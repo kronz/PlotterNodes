@@ -205,6 +205,14 @@ namespace Plotter.Internal
         private const double HiddenGap = 3e-3;
         /// <summary>Pieces lying along an already kept piece of the same visibility within this (x drawing diagonal) are dropped.</summary>
         private const double OverlapGap = 1.5e-3;
+        /// <summary>How far from parallel (sine of the angle) a piece may be and still count as running along another one; 30 degrees.</summary>
+        private const double ParallelSin = 0.5;
+        /// <summary>How far past the end of a kept piece (x its length) a piece may reach and still count as running along it, hidden under visible.</summary>
+        private const double OverhangLoose = 0.25;
+        /// <summary>The same for pieces of one visibility: tight, so that the piece between two crossings is not covered by the neighbours it is chained to.</summary>
+        private const double OverhangStrict = 0.05;
+        /// <summary>Ceiling on the overlap distance as a fraction of the piece's own length, so the overlap test does not widen with the drawing.</summary>
+        private const double MaxGapPerLength = 0.5;
 
         internal sealed class Output
         {
@@ -1285,12 +1293,15 @@ namespace Plotter.Internal
         private sealed class SegGrid
         {
             private readonly double gap, inv;
+            /// <summary>Same visibility: the distance and the overhang are limited by the piece itself (see Covers).</summary>
+            private readonly bool strict;
             private readonly Dictionary<(long, long), List<int>> cells = new Dictionary<(long, long), List<int>>();
             private readonly List<Piece> segs = new List<Piece>();
 
-            public SegGrid(double gap)
+            public SegGrid(double gap, bool strict)
             {
                 this.gap = gap;
+                this.strict = strict;
                 inv = 1.0 / gap;
             }
 
@@ -1326,26 +1337,63 @@ namespace Plotter.Internal
                 return list;
             }
 
-            public bool Near(double px, double py)
+            /// <summary>
+            /// Is (px, py) within gap of a stored segment that runs in the direction (dx, dy)? The
+            /// point must lie beside the segment's body, not off one of its ends: a point off the
+            /// end is only level with the segment's tip, and in a crowded drawing (gap is a fraction
+            /// of the whole drawing, so a chord of one of thousands of curves is far shorter than
+            /// gap) that is where the next chord of the same curve sits. The direction test rejects
+            /// segments merely crossing it, which short pieces are surrounded by in such drawings.
+            /// </summary>
+            private bool Near(double px, double py, double dx, double dy, double dlen, double g)
             {
                 var cx = (long)Math.Floor(px * inv);
                 var cy = (long)Math.Floor(py * inv);
-                var g2 = gap * gap;
-                for (var dx = -1; dx <= 1; dx++)
-                for (var dy = -1; dy <= 1; dy++)
+                var g2 = g * g;
+                for (var ox = -1; ox <= 1; ox++)
+                for (var oy = -1; oy <= 1; oy++)
                 {
-                    if (!cells.TryGetValue((cx + dx, cy + dy), out var list)) continue;
+                    if (!cells.TryGetValue((cx + ox, cy + oy), out var list)) continue;
                     foreach (var i in list)
                     {
                         var s = segs[i];
-                        if (Geometry2D.DistanceSquaredPointSegment(new Vec2(px, py), new Vec2(s.Ax, s.Ay), new Vec2(s.Bx, s.By)) <= g2) return true;
+                        var sx = s.Bx - s.Ax;
+                        var sy = s.By - s.Ay;
+                        var len2 = sx * sx + sy * sy;
+                        if (len2 <= 0) continue;
+                        if (dlen > 0 && Math.Abs(dx * sy - dy * sx) > ParallelSin * dlen * Math.Sqrt(len2)) continue;
+                        // Overhang allowance along s: about g, but never so much of a short s that
+                        // the end test stops separating a duplicate from the next chord of a curve.
+                        var slack = Math.Min(strict ? OverhangStrict : OverhangLoose, g / Math.Sqrt(len2));
+                        var t = ((px - s.Ax) * sx + (py - s.Ay) * sy) / len2;
+                        if (t < -slack || t > 1.0 + slack) continue;
+                        if (t < 0.0) t = 0.0; else if (t > 1.0) t = 1.0;
+                        var ex = s.Ax + sx * t - px;
+                        var ey = s.Ay + sy * t - py;
+                        if (ex * ex + ey * ey <= g2) return true;
                     }
                 }
                 return false;
             }
 
-            /// <summary>Both ends and the midpoint within gap: the piece runs along kept segments.</summary>
-            public bool Covers(Piece p) => Near(p.Ax, p.Ay) && Near(p.Bx, p.By) && Near((p.Ax + p.Bx) * 0.5, (p.Ay + p.By) * 0.5);
+            /// <summary>
+            /// Both ends and the midpoint beside a segment running the same way: the piece runs
+            /// along kept segments. The distance allowed is gap, and in strict mode never more
+            /// than a fraction of the piece's own length: gap is a fraction of the whole
+            /// drawing, so it grows as a drawing of thousands of curves grows, and two curves a
+            /// clearly visible distance apart would otherwise merge into one once inside it.
+            /// </summary>
+            public bool Covers(Piece p)
+            {
+                var dx = p.Bx - p.Ax;
+                var dy = p.By - p.Ay;
+                var dlen = Math.Sqrt(dx * dx + dy * dy);
+                var g = strict ? Math.Min(gap, dlen * MaxGapPerLength) : gap;
+                if (!(g > 0)) return false;
+                return Near(p.Ax, p.Ay, dx, dy, dlen, g)
+                    && Near(p.Bx, p.By, dx, dy, dlen, g)
+                    && Near((p.Ax + p.Bx) * 0.5, (p.Ay + p.By) * 0.5, dx, dy, dlen, g);
+            }
         }
 
         /// <summary>
@@ -1356,7 +1404,9 @@ namespace Plotter.Internal
         private static List<Piece> RemoveNear(List<Piece> hidden, List<Piece> visible, double gap)
         {
             if (gap <= 0 || hidden.Count == 0 || visible.Count == 0) return hidden;
-            var grid = new SegGrid(gap);
+            // Not strict: this is about a hidden line plotting on top of a visible one, so even a
+            // piece far shorter than gap is covered when it sits on the visible stroke.
+            var grid = new SegGrid(gap, strict: false);
             foreach (var p in visible) grid.Add(p);
             var result = new List<Piece>(hidden.Count);
             foreach (var p in hidden) if (!grid.Covers(p)) result.Add(p);
@@ -1380,7 +1430,9 @@ namespace Plotter.Internal
                 len[i] = -((p.Bx - p.Ax) * (p.Bx - p.Ax) + (p.By - p.Ay) * (p.By - p.Ay));
             }
             Array.Sort(len, order);
-            var grid = new SegGrid(gap);
+            // Strict: both pieces are lines of the drawing, so a piece is only a repeat of another
+            // when it is close and short beside it, not merely somewhere near it.
+            var grid = new SegGrid(gap, strict: true);
             var keep = new bool[pieces.Count];
             foreach (var i in order)
             {

@@ -32,6 +32,10 @@ python tests\make2d\suite.py all
 
 # Pictures of individual cases (matplotlib)
 python tests\make2d\plot_case.py cube_sphere_cavity sweep2 torus iso --engine csharp
+
+# Curve density regression (nothing occludes, so every curve must come back whole)
+python tests\make2d\density.py                    # C# engine, needs build.ps1 -Make2DTests first
+python tests\make2d\density.py --engine python    # prototype, smaller sizes
 ```
 
 Reports: `tests\make2d\results\report_<engine>.html` (table plus an SVG per failing case: green dots expected visible, orange expected hidden, black and grey engine lines, circles mark missing and spurious lines). `results\summary_<engine>.json` holds the metrics. `expected\` (oracle cache) is rebuilt automatically when missing; `cases\` is the engine input and is regenerated with `suite.py generate`.
@@ -49,7 +53,7 @@ Engine changes made against the suite (both engines):
 1. **Per-face topology.** When a body's input indexing shares vertices inside faces but not across them (how faceters deliver meshes), edges inside a face are never creases and joined edges are creases only if they fold clearly more than the surrounding facets. Fixes interior creases on coarse curved meshes (sphere_coarse) and keeps seams of periodic faces hidden. Soups and fully welded meshes still use the crease angle.
 2. **Silhouette self-occlusion.** Triangles sharing a vertex with a silhouette edge no longer hide it (mesh contours zigzag around the true one).
 3. **Hidden lines along visible ones** (within 0.3 % of the drawing) are dropped, e.g. the second rim of a cracked mesh.
-4. **Overlapping strokes** of the same visibility (within 0.15 %) are drawn once, e.g. the fan of tiny contour edges where a contour runs along the view direction.
+4. **Overlapping strokes** of the same visibility (within 0.15 %) are drawn once, e.g. the fan of tiny contour edges where a contour runs along the view direction. A piece counts as running along a kept one only when both ends and the midpoint lie beside its body rather than off one of its ends, the two are within 30 deg of parallel, and the distance is no more than half the piece's own length. Without those conditions a drawing of a few thousand curves came out as dotted lines: 0.15 % of the drawing diagonal is much longer than one chord of such a curve, so neighbouring chords and crossing lines covered it (`density.py`). The hidden-under-visible test (3 above) keeps the looser form, since a hidden piece plots on top of a visible stroke however short it is.
 
 The C# reader now prefers `VerticesAsThreeNumbers` + `VertexIndicesByTri` when they reproduce `TrianglesAsNineNumbers` exactly (so per-face topology is available) and falls back to the raw corners otherwise; `Make2D.Diagnostics` reports which was used per body.
 

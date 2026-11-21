@@ -808,42 +808,31 @@ def remove_near(hidden, visible, gap):
     where two faces were tessellated with different divisions (a crack)."""
     if not hidden or not visible or gap <= 0:
         return hidden
-    inv = 1.0 / gap
-    grid = defaultdict(list)
-    for i, (p, q, _) in enumerate(visible):
-        x0, x1 = sorted((math.floor(p[0] * inv), math.floor(q[0] * inv)))
-        y0, y1 = sorted((math.floor(p[1] * inv), math.floor(q[1] * inv)))
-        if (x1 - x0 + 1) * (y1 - y0 + 1) > 4096:
-            continue
-        for x in range(x0, x1 + 1):
-            for y in range(y0, y1 + 1):
-                grid[(x, y)].append(i)
-
-    def near(pt):
-        cx, cy = math.floor(pt[0] * inv), math.floor(pt[1] * inv)
-        for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
-                for i in grid.get((cx + dx, cy + dy), ()):
-                    a, b, _ = visible[i]
-                    if dist_point_seg2(pt, a, b) <= gap:
-                        return True
-        return False
-
-    out = []
-    for p, q, typ in hidden:
-        m = ((p[0] + q[0]) * 0.5, (p[1] + q[1]) * 0.5)
-        if near(p) and near(q) and near(m):
-            continue
-        out.append((p, q, typ))
-    return out
+    # Not strict: this is about a hidden line plotting on top of a visible one, so even a piece
+    # far shorter than gap is covered when it sits on the visible stroke.
+    grid = SegGrid(gap, strict=False)
+    for p, q, _ in visible:
+        grid.add(p, q)
+    return [(p, q, typ) for p, q, typ in hidden if not grid.covers(p, q)]
 
 
 class SegGrid:
     """Segments hashed into cells of size `gap` for 'is this point within gap of a segment' queries."""
 
-    def __init__(self, gap):
+    # How far from parallel (sine of the angle) a piece may be and still count as running along
+    # another one (30 degrees); how far past the end of a kept piece (x its length) it may reach,
+    # loosely for hidden under visible and tightly between pieces of one visibility (so that the
+    # piece between two crossings is not covered by the neighbours it is chained to); and the
+    # ceiling on the distance as a fraction of the piece's own length.
+    parallel_sin = 0.5
+    overhang_loose = 0.25
+    overhang_strict = 0.05
+    max_gap_per_length = 0.5
+
+    def __init__(self, gap, strict=True):
         self.gap = gap
         self.inv = 1.0 / gap
+        self.strict = strict
         self.cells = defaultdict(list)
         self.segs = []
 
@@ -868,15 +857,49 @@ class SegGrid:
             for y in range(y0, y1 + 1):
                 self.cells[(x, y)].append(i)
 
-    def near(self, pt):
+    def near(self, pt, dx, dy, dlen, g):
+        """Is `pt` within g of a stored segment running in the direction (dx, dy)? The point must
+        lie beside the segment's body, not off one of its ends: a point off the end is only level
+        with the segment's tip, and in a crowded drawing (gap is a fraction of the whole drawing,
+        so a chord of one of thousands of curves is far shorter than gap) that is where the next
+        chord of the same curve sits. The direction test rejects segments merely crossing it."""
         cx, cy = math.floor(pt[0] * self.inv), math.floor(pt[1] * self.inv)
-        for dx in (-1, 0, 1):
-            for dy in (-1, 0, 1):
-                for i in self.cells.get((cx + dx, cy + dy), ()):
+        for ox in (-1, 0, 1):
+            for oy in (-1, 0, 1):
+                for i in self.cells.get((cx + ox, cy + oy), ()):
                     a, b = self.segs[i]
-                    if dist_point_seg2(pt, a, b) <= self.gap:
+                    sx, sy = b[0] - a[0], b[1] - a[1]
+                    len2 = sx * sx + sy * sy
+                    if len2 <= 0:
+                        continue
+                    slen = math.sqrt(len2)
+                    if dlen > 0 and abs(dx * sy - dy * sx) > self.parallel_sin * dlen * slen:
+                        continue
+                    # Overhang allowance along the segment: about g, but never so much of a short
+                    # one that the end test stops separating a duplicate from the next chord.
+                    slack = min(self.overhang_strict if self.strict else self.overhang_loose, g / slen)
+                    t = ((pt[0] - a[0]) * sx + (pt[1] - a[1]) * sy) / len2
+                    if t < -slack or t > 1.0 + slack:
+                        continue
+                    t = min(1.0, max(0.0, t))
+                    ex, ey = a[0] + sx * t - pt[0], a[1] + sy * t - pt[1]
+                    if ex * ex + ey * ey <= g * g:
                         return True
         return False
+
+    def covers(self, p, q):
+        """Both ends and the midpoint beside a segment running the same way: the piece runs along
+        stored segments. The distance allowed is gap, and in strict mode never more than a
+        fraction of the piece's own length: gap is a fraction of the whole drawing, so it
+        grows as a drawing of thousands of curves grows, and two curves a clearly visible distance
+        apart would otherwise merge into one as soon as they fell inside it."""
+        dx, dy = q[0] - p[0], q[1] - p[1]
+        dlen = math.hypot(dx, dy)
+        g = min(self.gap, dlen * self.max_gap_per_length) if self.strict else self.gap
+        if not g > 0:
+            return False
+        m = ((p[0] + q[0]) * 0.5, (p[1] + q[1]) * 0.5)
+        return self.near(p, dx, dy, dlen, g) and self.near(q, dx, dy, dlen, g) and self.near(m, dx, dy, dlen, g)
 
 
 def remove_overlaps(pieces, gap):
@@ -886,12 +909,13 @@ def remove_overlaps(pieces, gap):
     if gap <= 0 or len(pieces) < 2:
         return pieces
     order = sorted(range(len(pieces)), key=lambda i: -math.hypot(pieces[i][1][0] - pieces[i][0][0], pieces[i][1][1] - pieces[i][0][1]))
-    grid = SegGrid(gap)
+    # Strict: both pieces are lines of the drawing, so a piece is only a repeat of another when
+    # it is close and short beside it, not merely somewhere near it.
+    grid = SegGrid(gap, strict=True)
     keep = [False] * len(pieces)
     for i in order:
         p, q, _ = pieces[i]
-        m = ((p[0] + q[0]) * 0.5, (p[1] + q[1]) * 0.5)
-        if grid.segs and grid.near(p) and grid.near(q) and grid.near(m):
+        if grid.segs and grid.covers(p, q):
             continue
         keep[i] = True
         grid.add(p, q)

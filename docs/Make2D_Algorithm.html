@@ -181,7 +181,7 @@ sequenceDiagram
 <ol>
   <li><strong>Deduplicate.</strong> End points are quantised to the merge tolerance; identical visible pieces are kept once. Hidden pieces that coincide with a visible piece are dropped (for example the hidden bottom edges under the top edges in a plan view).</li>
   <li><strong>Hidden under visible.</strong> Hidden pieces lying within 0.3 % of the drawing diagonal of visible lines along their whole length are dropped (the second rim of a cracked mesh, a hidden rim running along its silhouette).</li>
-  <li><strong>Overlaps.</strong> Pieces running along an already kept piece of the same visibility within 0.15 % are drawn once (the fan of tiny contour edges where a contour runs along the view direction).</li>
+  <li><strong>Overlaps.</strong> Pieces running along an already kept piece of the same visibility within 0.15 % are drawn once (the fan of tiny contour edges where a contour runs along the view direction). "Running along" means both ends and the midpoint sit beside the kept piece's body, not off one of its ends, with the two within 30&deg; of parallel, and no further away than half the piece's own length. Without those three conditions a drawing of thousands of curves came out dotted: 0.15 % of the diagonal is far longer than one chord of such a curve, so each chord was swallowed by its neighbours and by the lines crossing it.</li>
   <li><strong>Chain.</strong> Pieces of the same kind are joined end to end; a chain stops at junctions where three or more pieces meet, so every polyline is an unambiguous pen stroke. Chains whose ends meet become closed loops.</li>
   <li><strong>Simplify.</strong> Douglas-Peucker at half the merge tolerance removes collinear vertices.</li>
 </ol>
