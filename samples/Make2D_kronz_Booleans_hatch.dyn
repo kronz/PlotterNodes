@@ -8,6 +8,10 @@
       "Vector": {
         "Key": "Autodesk.DesignScript.Geometry.Vector",
         "Value": "ProtoGeometry.dll"
+      },
+      "List": {
+        "Key": "List",
+        "Value": "BuiltIn.ds"
       }
     }
   },
@@ -1211,9 +1215,9 @@
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "64de6b02d87b48748b8b41d7574e1256",
+          "Id": "04e70aab019043769e0acdf85aefd49c",
           "Name": "integer",
-          "Description": "10",
+          "Description": "5",
           "UsingDefaultValue": false,
           "Level": 2,
           "UseLevels": false,
@@ -1222,7 +1226,7 @@
       ],
       "Replication": "Disabled",
       "Description": "Allows for DesignScript code to be authored directly",
-      "Code": "10;"
+      "Code": "5;"
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
@@ -2489,15 +2493,15 @@
         "FollowBackgroundCamera": true,
         "ShowSettingsPanel": true,
         "Camera": {
-          "EyeX": 22.61902618408203,
-          "EyeY": 19.424129486083984,
-          "EyeZ": -8.576004028320312,
-          "LookX": -16.15061378479004,
-          "LookY": -22.31319808959961,
-          "LookZ": 7.360130310058594,
-          "UpX": -0.7121458649635315,
-          "UpY": 0.6225138902664185,
-          "UpZ": 0.32453760504722595,
+          "EyeX": 6.660167217254639,
+          "EyeY": 2.7253572940826416,
+          "EyeZ": 3.3512816429138184,
+          "LookX": 0.0,
+          "LookY": -1.8247244358062744,
+          "LookZ": 0.0,
+          "UpX": 0.0,
+          "UpY": 0.0,
+          "UpZ": -1.0,
           "FieldOfView": 58.5
         },
         "Arctic": {
@@ -2760,36 +2764,6 @@
       ],
       "Replication": "Disabled",
       "Description": "Returns a color given a color range"
-    },
-    {
-      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
-      "Id": "1f0f86ea17ae4e899eb3d3af0a19d47d",
-      "NodeType": "FunctionNode",
-      "Inputs": [
-        {
-          "Id": "3cb245a1e85c4218b4c2ecd9f34bbe45",
-          "Name": "mesh",
-          "Description": "Autodesk.DesignScript.Geometry.Mesh",
-          "UsingDefaultValue": false,
-          "Level": 2,
-          "UseLevels": false,
-          "KeepListStructure": false
-        }
-      ],
-      "Outputs": [
-        {
-          "Id": "c44067f4d0fd426da6642a2841f3d5e2",
-          "Name": "Line[]",
-          "Description": "Line[]",
-          "UsingDefaultValue": false,
-          "Level": 2,
-          "UseLevels": false,
-          "KeepListStructure": false
-        }
-      ],
-      "FunctionSignature": "Autodesk.DesignScript.Geometry.Mesh.Edges",
-      "Replication": "Auto",
-      "Description": "Converts the Mesh edges to Lines, and returns them\n\nMesh.Edges ( ): Line[]"
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
@@ -3596,9 +3570,9 @@
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "deb7bbbdc7814fee84a3c17438c0574f",
+          "Id": "7c5adc169b5f423c9c9b6ff143018269",
           "Name": "double",
-          "Description": "0.5",
+          "Description": "0.3",
           "UsingDefaultValue": false,
           "Level": 2,
           "UseLevels": false,
@@ -3607,7 +3581,7 @@
       ],
       "Replication": "Disabled",
       "Description": "Allows for DesignScript code to be authored directly",
-      "Code": "0.5;"
+      "Code": "0.3;"
     },
     {
       "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
@@ -4245,8 +4219,8 @@
       ],
       "Replication": "Disabled",
       "Description": "Allows you to select a file on the system and returns its file path",
-      "HintPath": "C:\\Users\\zach\\Downloads\\eth-polyhedron-penetration\\source\\untitled.obj",
-      "InputValue": "C:\\Users\\zach\\Downloads\\eth-polyhedron-penetration\\source\\untitled.obj"
+      "HintPath": "D:\\MainData\\Dynamo\\stl\\lowRes\\stanford_bunny.obj",
+      "InputValue": "..\\..\\..\\Dynamo\\stl\\lowRes\\stanford_bunny.obj"
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
@@ -4354,9 +4328,9 @@
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "6f4f56d8f929418f901809558be3fc36",
+          "Id": "f665acea3d24497fa68bea1ea11048c8",
           "Name": "integer",
-          "Description": "10000",
+          "Description": "5000",
           "UsingDefaultValue": false,
           "Level": 2,
           "UseLevels": false,
@@ -4365,7 +4339,7 @@
       ],
       "Replication": "Disabled",
       "Description": "Allows for DesignScript code to be authored directly",
-      "Code": "10000;"
+      "Code": "5000;"
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
@@ -4413,9 +4387,9 @@
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "3adb6d3fd52e4344996fb79507b61371",
+          "Id": "28cd5d835c214f7692c48e07a0494872",
           "Name": "integer",
-          "Description": "10000",
+          "Description": "7500",
           "UsingDefaultValue": false,
           "Level": 2,
           "UseLevels": false,
@@ -4424,7 +4398,1197 @@
       ],
       "Replication": "Disabled",
       "Description": "Allows for DesignScript code to be authored directly",
-      "Code": "10000;"
+      "Code": "7500;"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "2f2b8bb6db2e4014bc4e208811ce093a",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "348860174b9c49e084062b47a75d8dce",
+          "Name": "integer",
+          "Description": "90",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "90;"
+    },
+    {
+      "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
+      "SerializedWidth": 0.0,
+      "SerializedHeight": 0.0,
+      "Id": "f182678bd0e844e6b20c694ff09d830c",
+      "NodeType": "StringInputNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "bc85dbf5687d43189c66291f80fa3a34",
+          "Name": "",
+          "Description": "String",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Creates a string.",
+      "InputValue": "D:\\MainData\\Dynamo\\stl\\lowRes"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "ad0999693f34433681db1c0a464c02b7",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [
+        {
+          "Id": "0bfa4cefcd6f4ff9b5e0b9e7288fbadd",
+          "Name": "x",
+          "Description": "x",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "cfc03c3bfdbe4dfa9f5c7ff2bbb03989",
+          "Name": "x",
+          "Description": "x",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "x;"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "acc3dfce113845ca9ea675e034d5e39a",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "023663945e3e46a6a0736e1a9b50c5c3",
+          "Name": "mesh",
+          "Description": "Autodesk.DesignScript.Geometry.Mesh",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "d0df9b0a1942404aa8a82b25f54bb80e",
+          "Name": "BoundingBox",
+          "Description": "BoundingBox",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Mesh.BoundingBox",
+      "Replication": "Auto",
+      "Description": "Mesh.BoundingBox ( ): BoundingBox"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "056dc9789ba44d3e9b927517912620c3",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "62c86f7560c54dafac5c7f71a86a0f0d",
+          "Name": "boundingBox",
+          "Description": "Autodesk.DesignScript.Geometry.BoundingBox",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "4e1014d7f8e247229429ab247a2d5ec8",
+          "Name": "Point",
+          "Description": "Point",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.BoundingBox.MinPoint",
+      "Replication": "Auto",
+      "Description": "The minimum point\n\nBoundingBox.MinPoint: Point"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "239d34750482496980ba8ac876de6a89",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "517f92256760401aa0b9b28bc02453ba",
+          "Name": "boundingBox",
+          "Description": "Autodesk.DesignScript.Geometry.BoundingBox",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "24748f0a0ca14c17bb935950301f4d85",
+          "Name": "Point",
+          "Description": "Point",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.BoundingBox.MaxPoint",
+      "Replication": "Auto",
+      "Description": "The maximum point\n\nBoundingBox.MaxPoint: Point"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "9cc1e4f93743413284b1b73e9d66faae",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "37c5842f23d04b9daaf60d7647e2050d",
+          "Name": "startPoint",
+          "Description": "Line start point\n\nPoint",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "89a51100afc74db5a662774308a39c55",
+          "Name": "endPoint",
+          "Description": "Line end point\n\nPoint",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "b17137eecf9943c0b1fc6a4cfcf2eb4e",
+          "Name": "Line",
+          "Description": "Line from start and end point",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Line.ByStartPointEndPoint@Autodesk.DesignScript.Geometry.Point,Autodesk.DesignScript.Geometry.Point",
+      "Replication": "Auto",
+      "Description": "Creates a straight Line between two input Points.\n\nLine.ByStartPointEndPoint (startPoint: Point, endPoint: Point): Line"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "009e50160696417bbecbdac053fff861",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "f0acd85721944c74b4d8358176c2a7cb",
+          "Name": "curve",
+          "Description": "Autodesk.DesignScript.Geometry.Curve",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "3bab9bf2ee634e8893c2733e3176d309",
+          "Name": "param",
+          "Description": "The parameter at which to evaluate\n\ndouble\nDefault value : 0",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "4adb4a34367d44f9b608e103bd1812bd",
+          "Name": "Point",
+          "Description": "Point",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Curve.PointAtParameter@double",
+      "Replication": "Auto",
+      "Description": "Get a Point on the Curve at a specified parameter between StartParameter() and EndParameter()\n\nCurve.PointAtParameter (param: double = 0): Point"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "0d516fd4337f4128ab40e2c06458d083",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "944ed3248419475fb2a28ea3fc67633b",
+          "Name": "double",
+          "Description": "0.5",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "0.5;"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "ebbbd5cc059c46b781f84e8da5707edb",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "8144653daa544ba19b2a403b4904ebf9",
+          "Name": "start",
+          "Description": "Start point of vector\n\nPoint",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "88321590fd9040cab30d5dff825960e9",
+          "Name": "end",
+          "Description": "End point of vector\n\nPoint",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "f2d1941c53764c83a7e4ee28e58aa2db",
+          "Name": "Vector",
+          "Description": "Vector created from two points",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Vector.ByTwoPoints@Autodesk.DesignScript.Geometry.Point,Autodesk.DesignScript.Geometry.Point",
+      "Replication": "Auto",
+      "Description": "Form a Vector by two end points. The result is a vector from the start to the end point.\n\nVector.ByTwoPoints (start: Point, end: Point): Vector"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "fa950f454387441bb9e594f6cabbfa29",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "0e803018b9714e1a8fa025a0d4738e70",
+          "Name": "x",
+          "Description": "X coordinate\n\ndouble\nDefault value : 0",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "f00e2d65899e4e979109634dda2d421f",
+          "Name": "y",
+          "Description": "Y coordinate\n\ndouble\nDefault value : 0",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "8111117ec8104db58488ee2e7310f465",
+          "Name": "z",
+          "Description": "Z coordinate\n\ndouble\nDefault value : 0",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "2aab75c27eb34b89acfa511ab0e75b97",
+          "Name": "Point",
+          "Description": "Point created by coordinates",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Point.ByCoordinates@double,double,double",
+      "Replication": "Auto",
+      "Description": "Form a Point given 3 cartesian coordinates\n\nPoint.ByCoordinates (x: double = 0, y: double = 0, z: double = 0): Point"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "aeb92be9770f4dd7b21e41e44a79fcf1",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "9743836e3eed4386a23a3dff927e3304",
+          "Name": "mesh",
+          "Description": "Autodesk.DesignScript.Geometry.Mesh",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "7b6b5238bd854b018c7ca5eac66ca544",
+          "Name": "vector",
+          "Description": "Vector",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "0a15eefa9a314872825462689e2226d1",
+          "Name": "Mesh",
+          "Description": "Mesh",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Mesh.Translate@Autodesk.DesignScript.Geometry.Vector",
+      "Replication": "Auto",
+      "Description": "Translate a Mesh in the direction of input Vector by the length of the Vector\n\nMesh.Translate (vector: Vector): Mesh"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "966b66d87dbc436ba7c1696c820d9239",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "aea688427b8740739e389e3666d553c1",
+          "Name": "mesh",
+          "Description": "Autodesk.DesignScript.Geometry.Mesh",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "423c3690ab474f218d181931f5901551",
+          "Name": "axis",
+          "Description": "Vector",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "3060e7eb141e4912b411d9979505ab4b",
+          "Name": "degrees",
+          "Description": "double\nDefault value : 0",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "df721fd847be4482a4367beb90e34258",
+          "Name": "Mesh",
+          "Description": "Mesh",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Mesh.Rotate@Autodesk.DesignScript.Geometry.Vector,double",
+      "Replication": "Auto",
+      "Description": "Rotate the Mesh around the input axis by the given angle.\n\nMesh.Rotate (axis: Vector, degrees: double = 0): Mesh"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "2769859cc86749fba0c3e9c3fd9f7559",
+      "NodeType": "FunctionNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "a1232b3fbf9049bba8ab29f422a573df",
+          "Name": "Vector",
+          "Description": "Canonical X axis vector (1,0,0)",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Vector.XAxis",
+      "Replication": "Auto",
+      "Description": "Get the canonical X axis Vector (1,0,0)\n\nVector.XAxis ( ): Vector"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "5eca6a3caca84279a2a4c28cf50bfb80",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "efab30f81d884099a2460fd31f732f43",
+          "Name": "integer",
+          "Description": "90",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "90;"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "df3604000a4a4c78ab2326827b540831",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "c650c50d2b3d49b8a49e0b1bd234ceb9",
+          "Name": "numbers",
+          "Description": "List of numbers to adjust range of.\n\ndouble[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "c69b8ef1048c45afbd338d31f1f2e9ab",
+          "Name": "newMin",
+          "Description": "New minimum of the range.\n\ndouble\nDefault value : 0",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "667ea869805440d0b7807c6e28f8d7b6",
+          "Name": "newMax",
+          "Description": "New maximum of the range\n\ndouble\nDefault value : 1",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "280e73d7478f47f49e4fa4e64eb7510c",
+          "Name": "list",
+          "Description": "List remapped to new range.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "DSCore.Math.RemapRange@double[],double,double",
+      "Replication": "Auto",
+      "Description": "Adjusts the range of a list of numbers while preserving the distribution ratio.\n\nMath.RemapRange (numbers: double[], newMin: double = 0, newMax: double = 1): var[]..[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "81dff9e244254d8aa2bfac9ab2154cf0",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "19a7da54394f4dd88414cc61f9c68845",
+          "Name": "double",
+          "Description": "0.7",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "fa89f86315c645fdafe76968ac513be0",
+          "Name": "double",
+          "Description": "0.001",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "0.7;\n0.001;"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "8ec77ddc3b014666a30e21e5056df23b",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "666afe5bc460427fbb27a09e247efeef",
+          "Name": "list",
+          "Description": "List to flatten.\n\nvar[]..[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "fa7018960202429cab21a11eb3082766",
+          "Name": "amount",
+          "Description": "Layers of list nesting to remove (-1 will remove all list nestings)\n\nint\nDefault value : -1",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "41cee3e01a6f44a9836977f01cb9c293",
+          "Name": "list",
+          "Description": "Flattened list by amount",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "DSCore.List.Flatten@var[]..[],int",
+      "Replication": "Auto",
+      "Description": "Flattens a nested list of lists by a certain amount.\n\nList.Flatten (list: var[]..[], amount: int = -1): var[]..[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "1e6620e169264f64adf079e0cb4776a7",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [
+        {
+          "Id": "b59c9891fdeb4bd7966f3443e4fdc608",
+          "Name": "x",
+          "Description": "x",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "fdfb55b5e1f04f1e9b49d3eeee98db00",
+          "Name": "function",
+          "Description": "DesignScript.Builtin.Get.ValueAtIndex(x, 0)",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "x[0];"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "33288e86c2ed444cb9398d2ddea880b5",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [
+        {
+          "Id": "2c6c5cbeb9a4410492b50f4a4e11b756",
+          "Name": "n",
+          "Description": "n",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "35a2441d85764133bc07f4a80b0ab778",
+          "Name": "list",
+          "Description": "[0..n]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "[0..n];"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "8cb6019c670b4359b152acfa9cf15f3f",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "024030d0dc674be4859135ca168fec6e",
+          "Name": "list",
+          "Description": "List to fetch an item from.\n\nvar[]..[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": true,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "7e96a4b3974b4be3bddbfc3b4af36329",
+          "Name": "index",
+          "Description": "Index of the item to be fetched.\n\nint",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": true,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "035d0429761840bd96ae0adbf0dc079d",
+          "Name": "item",
+          "Description": "Item in the list at the given index.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "DSCore.List.GetItemAtIndex@var[]..[],int",
+      "Replication": "Auto",
+      "Description": "Returns an item from the given list that's located at the specified index.\n\nList.GetItemAtIndex (list: var[]..[], index: int): var[]..[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "3ae56026ed9d4765af0edbff1ea4702a",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "3dca22a2cc224287802a4cd015c8c796",
+          "Name": "points",
+          "Description": "Points for nurbs curve\n\nPoint[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "a1b52cdb6f904503b5051beb96b3ba1f",
+          "Name": "NurbsCurve",
+          "Description": "Nurbscurve created from points",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.NurbsCurve.ByPoints@Autodesk.DesignScript.Geometry.Point[]",
+      "Replication": "Auto",
+      "Description": "Create a BSplineCurve by interpolating between points.\n\nNurbsCurve.ByPoints (points: Point[]): NurbsCurve"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "d064c66439fd4c3999e8cf0e618aceff",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "de6fc02cccae458b848e12e291275a21",
+          "Name": "list",
+          "Description": "List to shuffle.\n\nvar[]..[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": true,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "22cc12bda0b54152aec7b2f7c4097868",
+          "Name": "seed",
+          "Description": "Seed value for the random number generator.\n\nint",
+          "UsingDefaultValue": false,
+          "Level": 1,
+          "UseLevels": true,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "a6d9e1ca8bb0455cbfa5415293275b61",
+          "Name": "list",
+          "Description": "Randomized list.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "DSCore.List.Shuffle@var[]..[],int",
+      "Replication": "Auto",
+      "Description": "Shuffles a list, randomizing the order of its items based on an intial seed value.\n\nList.Shuffle (list: var[]..[], seed: int): var[]..[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "1ba83ed1883f42639159faf41597cb95",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "780a7bc877f344bcba0c8f1a2aefa997",
+          "Name": "number",
+          "Description": "Number to round up.\n\ndouble",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "250fc88223d4417c9829db526f264856",
+          "Name": "int",
+          "Description": "First integer greater than the number",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "DSCore.Math.Ceiling@double",
+      "Replication": "Auto",
+      "Description": "Returns the first integer greater than the number\n\nMath.Ceiling (number: double): int"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "e63151cee7644f359b66cbed4c28b0c4",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "2cedb67f38094b8e9bda95ad593a488b",
+          "Name": "numbers",
+          "Description": "List of numbers to adjust range of.\n\ndouble[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "c975f73c4c8a4bb9bdfb744079fa71ce",
+          "Name": "newMin",
+          "Description": "New minimum of the range.\n\ndouble\nDefault value : 0",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "fc2eca58ae3d4b0bad32f6bf090940c7",
+          "Name": "newMax",
+          "Description": "New maximum of the range\n\ndouble\nDefault value : 1",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "0e09d8bb119049108e13c8dd45e8bf34",
+          "Name": "list",
+          "Description": "List remapped to new range.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "DSCore.Math.RemapRange@double[],double,double",
+      "Replication": "Auto",
+      "Description": "Adjusts the range of a list of numbers while preserving the distribution ratio.\n\nMath.RemapRange (numbers: double[], newMin: double = 0, newMax: double = 1): var[]..[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "5d2f306114c441f29ef8baf4199c41d2",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "8be534d81e284501ab74384370aa28ab",
+          "Name": "list",
+          "Description": "List to flatten.\n\nvar[]..[]",
+          "UsingDefaultValue": false,
+          "Level": 3,
+          "UseLevels": true,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "b1a04bcbfa8847caad8e31d01469c6a9",
+          "Name": "amount",
+          "Description": "Layers of list nesting to remove (-1 will remove all list nestings)\n\nint\nDefault value : -1",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "f77512ae86194315aca207fc047284e7",
+          "Name": "list",
+          "Description": "Flattened list by amount",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "DSCore.List.Flatten@var[]..[],int",
+      "Replication": "Auto",
+      "Description": "Flattens a nested list of lists by a certain amount.\n\nList.Flatten (list: var[]..[], amount: int = -1): var[]..[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "082845c271e7441b9570f3e07a3bc3f0",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [
+        {
+          "Id": "fcd8d71c021d402ebdeeba70567e2d70",
+          "Name": "n",
+          "Description": "n",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "4f6ca0e3ac9c4852ae21202bd4d0d3ce",
+          "Name": "range",
+          "Description": "1..List.Count(n)",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "1..List.Count(n);"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "ff4ba50b8ee242d3a78ca910a00a0ce7",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "6609d59155614d56889aa557e98bc7fa",
+          "Name": "integer",
+          "Description": "8",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "8;"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "6517a386b5604aa7ae83d8969c4e9881",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "3b9a9668e71c46d2a17228afb6a14903",
+          "Name": "curve",
+          "Description": "Autodesk.DesignScript.Geometry.Curve",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "8a556a7164874c60957c5c59d60f6b65",
+          "Name": "param",
+          "Description": "The parameter at which to evaluate\n\ndouble\nDefault value : 0",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "637781d7ebff4998af546454ddb0bcd4",
+          "Name": "Point",
+          "Description": "Point",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Curve.PointAtParameter@double",
+      "Replication": "CrossProduct",
+      "Description": "Get a Point on the Curve at a specified parameter between StartParameter() and EndParameter()\n\nCurve.PointAtParameter (param: double = 0): Point"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "989916e4609649e18b791a5868eb1a71",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "6678b4f9c57d4566b3cec3d049244aa4",
+          "Name": "surface",
+          "Description": "Autodesk.DesignScript.Geometry.Surface",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "07a9221adce4499abfa52fd1c546959b",
+          "Name": "Curve[]",
+          "Description": "Curve[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Surface.PerimeterCurves",
+      "Replication": "Auto",
+      "Description": "Return all the boundary Curves of the Surface.\n\nSurface.PerimeterCurves ( ): Curve[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "3f3353a7ab824a12b26104fd12abaa91",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "2695e2c8807b404fa2dc1a8ac80f9fc7",
+          "Name": "list",
+          "Description": "[0.25, 0.5, 0.75]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "[0.25,0.5, 0.75];"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "fc855a1289b24712a3583606263a7b94",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "528d391637d94e17a532c59c6914d8e2",
+          "Name": "geometry",
+          "Description": "Autodesk.DesignScript.Geometry.Geometry",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "2c202aaaa8e244e1829c27f3e15dc12a",
+          "Name": "direction",
+          "Description": "Displacement direction.\n\nVector",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "efc3e0fe95ef45589b266e16f752debc",
+          "Name": "distance",
+          "Description": "Displacement distance along given direction.\n\ndouble",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "caa2239b801d45f5994067f601a9e159",
+          "Name": "Geometry",
+          "Description": "Transformed Geometry.",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.Geometry.Translate@Autodesk.DesignScript.Geometry.Vector,double",
+      "Replication": "Auto",
+      "Description": "Translates any geometry type by the given distance in the given direction.\n\nGeometry.Translate (direction: Vector, distance: double): Geometry"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
+      "Id": "ad34a0f301bf4048b117e9c77ecc175a",
+      "NodeType": "CodeBlockNode",
+      "Inputs": [],
+      "Outputs": [
+        {
+          "Id": "83ec9d8a54834a81a40b1020d1c58fd4",
+          "Name": "double",
+          "Description": "0.01",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Replication": "Disabled",
+      "Description": "Allows for DesignScript code to be authored directly",
+      "Code": "0.01;"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "4523039bbbee4924add7c9bad06a0b2c",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "c267974fe158412e96b9bfe2775b8a1b",
+          "Name": "points",
+          "Description": "Points to make polycurve\n\nPoint[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "73e65eac30e8424a9743d2d40af4d2ff",
+          "Name": "connectLastToFirst",
+          "Description": "True to connect last point to first point, false to leave open\n\nbool\nDefault value : false",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "317c3ab3e04a4029beb9c589a9820aad",
+          "Name": "PolyCurve",
+          "Description": "Polycurve created by points",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.PolyCurve.ByPoints@Autodesk.DesignScript.Geometry.Point[],bool",
+      "Replication": "Auto",
+      "Description": "Make PolyCurve by connecting points. Set the 'connectLastToFirst' input to true to close the PolyCurve.\n\nPolyCurve.ByPoints (points: Point[], connectLastToFirst: bool = false): PolyCurve"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "dfb7d0905685448da8fdb890a42d99fd",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "63c3ec71ceb64f66b4d0e68f1ca5c834",
+          "Name": "polyCurve",
+          "Description": "Autodesk.DesignScript.Geometry.PolyCurve",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "c26ec2e08ab8439ea92860d10fa4bf7e",
+          "Name": "Curve[]",
+          "Description": "Curve[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "Autodesk.DesignScript.Geometry.PolyCurve.Curves",
+      "Replication": "Auto",
+      "Description": "Returns curves of the polycurve\n\nPolyCurve.Curves ( ): Curve[]"
+    },
+    {
+      "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
+      "Id": "c49d0e5c940e403c818ca1cc87b5fd77",
+      "NodeType": "FunctionNode",
+      "Inputs": [
+        {
+          "Id": "07ba3c9729ee499da7f7975215acc1c6",
+          "Name": "list",
+          "Description": "List to flatten.\n\nvar[]..[]",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        },
+        {
+          "Id": "d9ca93dcef1b433185093423c7e0ff8c",
+          "Name": "amount",
+          "Description": "Layers of list nesting to remove (-1 will remove all list nestings)\n\nint\nDefault value : -1",
+          "UsingDefaultValue": true,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "Outputs": [
+        {
+          "Id": "0e43602e5db54dbe8cad7f4fe8004d54",
+          "Name": "list",
+          "Description": "Flattened list by amount",
+          "UsingDefaultValue": false,
+          "Level": 2,
+          "UseLevels": false,
+          "KeepListStructure": false
+        }
+      ],
+      "FunctionSignature": "DSCore.List.Flatten@var[]..[],int",
+      "Replication": "Auto",
+      "Description": "Flattens a nested list of lists by a certain amount.\n\nList.Flatten (list: var[]..[], amount: int = -1): var[]..[]"
     }
   ],
   "Connectors": [
@@ -4753,15 +5917,15 @@
       "IsHidden": "False"
     },
     {
-      "Start": "64de6b02d87b48748b8b41d7574e1256",
+      "Start": "04e70aab019043769e0acdf85aefd49c",
       "End": "890d9b340a7a43dc8e6a191d639344cc",
-      "Id": "efa6a36e42054ef0870a9582013281e4",
+      "Id": "86c7889393474e7cb9138fbd6c3b802a",
       "IsHidden": "False"
     },
     {
-      "Start": "64de6b02d87b48748b8b41d7574e1256",
+      "Start": "04e70aab019043769e0acdf85aefd49c",
       "End": "4fc1617303b7441d8804918dce4f5c19",
-      "Id": "9cea46d98554443dbed7a3b6042a02ce",
+      "Id": "b8895221380b4b02a90605b654a551bb",
       "IsHidden": "False"
     },
     {
@@ -4993,6 +6157,12 @@
       "IsHidden": "False"
     },
     {
+      "Start": "75d456683a6a471b9fdc23b1e4af128b",
+      "End": "c650c50d2b3d49b8a49e0b1bd234ceb9",
+      "Id": "03a9bde7470e4da2af2ceb28f840d0d7",
+      "IsHidden": "False"
+    },
+    {
       "Start": "b80734ad802e47eda01898feb7ba5359",
       "End": "8f88bf230a8542ddb086a30f54d217a3",
       "Id": "30733420b35845d49f2264a20a5f72e1",
@@ -5012,38 +6182,14 @@
     },
     {
       "Start": "dfb96d8ed315490fafeaacd706dcd53c",
-      "End": "3cb245a1e85c4218b4c2ecd9f34bbe45",
-      "Id": "c482d6e5931b4477a5ef2946ddc10a00",
+      "End": "666afe5bc460427fbb27a09e247efeef",
+      "Id": "4d10a10872b54bb8b472401718161e12",
       "IsHidden": "False"
     },
     {
       "Start": "dfb96d8ed315490fafeaacd706dcd53c",
-      "End": "56c7b252e7984dfc874055aff8e7ed21",
-      "Id": "4963f07c0fdb4eceb3cb065ed9a78870",
-      "IsHidden": "False"
-    },
-    {
-      "Start": "dfb96d8ed315490fafeaacd706dcd53c",
-      "End": "df2ab028859e49158136b2bae5d10f51",
-      "Id": "ffa92087fb7244e2894f2c17732c8d56",
-      "IsHidden": "False"
-    },
-    {
-      "Start": "dfb96d8ed315490fafeaacd706dcd53c",
-      "End": "a5cd86453801428f9a09e3a6e67b3d6b",
-      "Id": "637f348134284cc5aaef2241922ac83b",
-      "IsHidden": "False"
-    },
-    {
-      "Start": "dfb96d8ed315490fafeaacd706dcd53c",
-      "End": "dab00de9764b4a1dbd8bb8b702010ba8",
-      "Id": "b3e1ac167aec47d69b296c08125ef6d0",
-      "IsHidden": "False"
-    },
-    {
-      "Start": "dfb96d8ed315490fafeaacd706dcd53c",
-      "End": "d0636fafd91147f08e2560f78910484d",
-      "Id": "f7abec909b654cf9abb988968c366dea",
+      "End": "b59c9891fdeb4bd7966f3443e4fdc608",
+      "Id": "90791a83a0114ada97d0e0a7cb7abf84",
       "IsHidden": "False"
     },
     {
@@ -5071,21 +6217,33 @@
       "IsHidden": "False"
     },
     {
-      "Start": "87b22fcdf0494223a07e379ec218195d",
-      "End": "075bfb8f68aa4bdf8b9910f98f3a0f04",
-      "Id": "3234ee0bed69433b9e10cf183df9a6ea",
-      "IsHidden": "False"
-    },
-    {
       "Start": "e4b37e7615ef400a93ca3d50a4626b99",
       "End": "27dfdebf700848eebfb88c4c9038c3da",
       "Id": "a6ec6e4b9cab4469b988fa30b33cc0f3",
       "IsHidden": "False"
     },
     {
+      "Start": "e4b37e7615ef400a93ca3d50a4626b99",
+      "End": "6678b4f9c57d4566b3cec3d049244aa4",
+      "Id": "ec387074350c4fe2bdc41ce1d0b11546",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "e4b37e7615ef400a93ca3d50a4626b99",
+      "End": "fcd8d71c021d402ebdeeba70567e2d70",
+      "Id": "13677bbc734b4bb9bef9db4e178390f0",
+      "IsHidden": "False"
+    },
+    {
       "Start": "fde18311a09f4aebb8a6b7bdc6c800e1",
       "End": "a29368a7e6d24782822554a2ad6a282d",
       "Id": "9308291ee0fe44e5b3db1d1703467a1b",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "fde18311a09f4aebb8a6b7bdc6c800e1",
+      "End": "2cedb67f38094b8e9bda95ad593a488b",
+      "Id": "2da6a03f163e4a18bcfe6d998c2cc90c",
       "IsHidden": "False"
     },
     {
@@ -5143,9 +6301,9 @@
       "IsHidden": "False"
     },
     {
-      "Start": "2b6c91d787fa44339fea288a657e69bd",
-      "End": "e8b3eecacafa4fab84e4a78aa8e438bb",
-      "Id": "cb3bb4c0f2c24528b8afa64e90cc6f3e",
+      "Start": "72dc7ac53e494cbb91afb469830850da",
+      "End": "2c202aaaa8e244e1829c27f3e15dc12a",
+      "Id": "ba976cb1916d4cb083e5102a5ce3ba10",
       "IsHidden": "False"
     },
     {
@@ -5155,9 +6313,9 @@
       "IsHidden": "False"
     },
     {
-      "Start": "deb7bbbdc7814fee84a3c17438c0574f",
+      "Start": "7c5adc169b5f423c9c9b6ff143018269",
       "End": "d71278e6bd5a404d91f143bf27ec1bca",
-      "Id": "f232fff30dab4ff080b2339e83cfed5a",
+      "Id": "4ea76cbe8aaa41b9b855cdaa58f09d68",
       "IsHidden": "False"
     },
     {
@@ -5252,32 +6410,278 @@
     },
     {
       "Start": "16387977f0d54afab19cb1c4c696f744",
-      "End": "ff11d22cb11442f0a69c9367a2ad7b76",
-      "Id": "ab7b7275fb054a5eba15a116b155ea12",
+      "End": "023663945e3e46a6a0736e1a9b50c5c3",
+      "Id": "a0b1381352b84405b39f5473f7581a6b",
       "IsHidden": "False"
     },
     {
-      "Start": "6f4f56d8f929418f901809558be3fc36",
+      "Start": "16387977f0d54afab19cb1c4c696f744",
+      "End": "9743836e3eed4386a23a3dff927e3304",
+      "Id": "f31b03c6ffe343a7ac2ae54aef38b457",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "f665acea3d24497fa68bea1ea11048c8",
       "End": "7bfe0e614e2e45028cee76d21b06e063",
-      "Id": "39c9be82ab084d99af02cf13d0771c8d",
+      "Id": "90be8295d0324f488fcb8773c43fb8ab",
       "IsHidden": "False"
     },
     {
       "Start": "56b1a7a6dda2403a9c4d967991c82433",
-      "End": "6caa1a8993214ee790697144eae76784",
-      "Id": "057c807d8d1d488eaf86846920fb4034",
+      "End": "aea688427b8740739e389e3666d553c1",
+      "Id": "757e434947bd4ab5be533665499bf369",
       "IsHidden": "False"
     },
     {
-      "Start": "56b1a7a6dda2403a9c4d967991c82433",
-      "End": "94cdbc6c4fe84e8fa7a4029702c28f2e",
-      "Id": "9730f321c8ad4d80964397824ee05866",
-      "IsHidden": "False"
-    },
-    {
-      "Start": "3adb6d3fd52e4344996fb79507b61371",
+      "Start": "28cd5d835c214f7692c48e07a0494872",
       "End": "066aa3402989407fa21baa440ec2b87d",
-      "Id": "2136f7a285cf426498b1db3f8aa7dbb8",
+      "Id": "04aaee8ba00048309b3f05163695578c",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "348860174b9c49e084062b47a75d8dce",
+      "End": "c95980388b0e4c13896efa4917fadd49",
+      "Id": "d9a8aac27b1047a8aa36cec54582b06b",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "cfc03c3bfdbe4dfa9f5c7ff2bbb03989",
+      "End": "6caa1a8993214ee790697144eae76784",
+      "Id": "613201dfa85745858a3066e368bdbef6",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "cfc03c3bfdbe4dfa9f5c7ff2bbb03989",
+      "End": "94cdbc6c4fe84e8fa7a4029702c28f2e",
+      "Id": "af7ec72a6b774cb9a59aa89413f412ca",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "d0df9b0a1942404aa8a82b25f54bb80e",
+      "End": "62c86f7560c54dafac5c7f71a86a0f0d",
+      "Id": "9a2cf08c7ca449e49eb1b02387364c3f",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "d0df9b0a1942404aa8a82b25f54bb80e",
+      "End": "517f92256760401aa0b9b28bc02453ba",
+      "Id": "1d611e0379634b628c584379e57e6384",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "4e1014d7f8e247229429ab247a2d5ec8",
+      "End": "37c5842f23d04b9daaf60d7647e2050d",
+      "Id": "97b25aa94bb44ba59c337632f2e067c5",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "24748f0a0ca14c17bb935950301f4d85",
+      "End": "89a51100afc74db5a662774308a39c55",
+      "Id": "6b7ef7bcb90640ae8f3c13a295b6ddbb",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "b17137eecf9943c0b1fc6a4cfcf2eb4e",
+      "End": "f0acd85721944c74b4d8358176c2a7cb",
+      "Id": "6bff3c88d1f54d70948f55e6258d3ca4",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "4adb4a34367d44f9b608e103bd1812bd",
+      "End": "8144653daa544ba19b2a403b4904ebf9",
+      "Id": "2806a28c0c1444f79d2a6f3c9e018ea5",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "944ed3248419475fb2a28ea3fc67633b",
+      "End": "3bab9bf2ee634e8893c2733e3176d309",
+      "Id": "b46e50518df74b1f916f3eb0057b5a96",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "f2d1941c53764c83a7e4ee28e58aa2db",
+      "End": "7b6b5238bd854b018c7ca5eac66ca544",
+      "Id": "bf675a76b4df4afb804b077165f494bb",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "2aab75c27eb34b89acfa511ab0e75b97",
+      "End": "88321590fd9040cab30d5dff825960e9",
+      "Id": "31876c65925c48fe831f173c2eb63592",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "0a15eefa9a314872825462689e2226d1",
+      "End": "ff11d22cb11442f0a69c9367a2ad7b76",
+      "Id": "f213295d90b143e39d9b6014e81de725",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "df721fd847be4482a4367beb90e34258",
+      "End": "0bfa4cefcd6f4ff9b5e0b9e7288fbadd",
+      "Id": "8759e2706ed140a8bc216b198dedfa28",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "a1232b3fbf9049bba8ab29f422a573df",
+      "End": "423c3690ab474f218d181931f5901551",
+      "Id": "b3463c4d71364095a3a47f1080c1045e",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "efab30f81d884099a2460fd31f732f43",
+      "End": "3060e7eb141e4912b411d9979505ab4b",
+      "Id": "07fc8f698efa4a8c91d4e271c8f4e15b",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "280e73d7478f47f49e4fa4e64eb7510c",
+      "End": "e8b3eecacafa4fab84e4a78aa8e438bb",
+      "Id": "1d26774ee23847bbac346333ec07c501",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "19a7da54394f4dd88414cc61f9c68845",
+      "End": "c69b8ef1048c45afbd338d31f1f2e9ab",
+      "Id": "90ddc68e3487451d95ecab52bd7d530e",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "fa89f86315c645fdafe76968ac513be0",
+      "End": "667ea869805440d0b7807c6e28f8d7b6",
+      "Id": "ea0bd28076b04149a35f9004dfe8d951",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "fdfb55b5e1f04f1e9b49d3eeee98db00",
+      "End": "56c7b252e7984dfc874055aff8e7ed21",
+      "Id": "5c01ccbbc28648fbbe6c8c64cb9060ce",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "fdfb55b5e1f04f1e9b49d3eeee98db00",
+      "End": "df2ab028859e49158136b2bae5d10f51",
+      "Id": "a78cdd2da44343d7a1e79588d09a0011",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "fdfb55b5e1f04f1e9b49d3eeee98db00",
+      "End": "a5cd86453801428f9a09e3a6e67b3d6b",
+      "Id": "161cce602b32430282a89e171f2f7908",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "fdfb55b5e1f04f1e9b49d3eeee98db00",
+      "End": "dab00de9764b4a1dbd8bb8b702010ba8",
+      "Id": "069bd9c67c6849f1b001ed2d69d08070",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "fdfb55b5e1f04f1e9b49d3eeee98db00",
+      "End": "d0636fafd91147f08e2560f78910484d",
+      "Id": "5fe56b9fed2f424eb1be63c54230af7d",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "35a2441d85764133bc07f4a80b0ab778",
+      "End": "7e96a4b3974b4be3bddbfc3b4af36329",
+      "Id": "283eb91db9a4495d937a6b9bb2485f75",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "035d0429761840bd96ae0adbf0dc079d",
+      "End": "3dca22a2cc224287802a4cd015c8c796",
+      "Id": "8c754b0709564aa893d2102405a0dda1",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "035d0429761840bd96ae0adbf0dc079d",
+      "End": "c267974fe158412e96b9bfe2775b8a1b",
+      "Id": "ab4b24ae270c4d84bd77342bd400f4e9",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "a1b52cdb6f904503b5051beb96b3ba1f",
+      "End": "528d391637d94e17a532c59c6914d8e2",
+      "Id": "ec7c8c45b8de455fae001f612340d1b3",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "a6d9e1ca8bb0455cbfa5415293275b61",
+      "End": "024030d0dc674be4859135ca168fec6e",
+      "Id": "aea2370da356469d9b5c6232b0b0ab1b",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "250fc88223d4417c9829db526f264856",
+      "End": "2c6c5cbeb9a4410492b50f4a4e11b756",
+      "Id": "9be1ecf11f134f968c09b9dfd726c864",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "0e09d8bb119049108e13c8dd45e8bf34",
+      "End": "780a7bc877f344bcba0c8f1a2aefa997",
+      "Id": "e119068c3977498389785d4cc99ec326",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "f77512ae86194315aca207fc047284e7",
+      "End": "de6fc02cccae458b848e12e291275a21",
+      "Id": "3ea3e6ab0bed4f7bb1cdb4b3fb7911f9",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "4f6ca0e3ac9c4852ae21202bd4d0d3ce",
+      "End": "22cc12bda0b54152aec7b2f7c4097868",
+      "Id": "6c6ebb269ee6416ab22f69f7ab6dea7c",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "6609d59155614d56889aa557e98bc7fa",
+      "End": "fc2eca58ae3d4b0bad32f6bf090940c7",
+      "Id": "b16c8a17dd4b472b85e8663a37b3ff7d",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "637781d7ebff4998af546454ddb0bcd4",
+      "End": "8be534d81e284501ab74384370aa28ab",
+      "Id": "230e68a256ed4ed78a59198c38318486",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "07a9221adce4499abfa52fd1c546959b",
+      "End": "3b9a9668e71c46d2a17228afb6a14903",
+      "Id": "348a49f13c554e71908a5158bbb05131",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "2695e2c8807b404fa2dc1a8ac80f9fc7",
+      "End": "8a556a7164874c60957c5c59d60f6b65",
+      "Id": "acb3748eceb94563bded647ad162c468",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "caa2239b801d45f5994067f601a9e159",
+      "End": "075bfb8f68aa4bdf8b9910f98f3a0f04",
+      "Id": "71e1ff14ad894d4ca32f57d1560260d9",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "83ec9d8a54834a81a40b1020d1c58fd4",
+      "End": "efc3e0fe95ef45589b266e16f752debc",
+      "Id": "157c4caab3de4f84a39da1698b25a241",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "317c3ab3e04a4029beb9c589a9820aad",
+      "End": "63c3ec71ceb64f66b4d0e68f1ca5c834",
+      "Id": "c30cf648beba431db5eeec8496c64f14",
+      "IsHidden": "False"
+    },
+    {
+      "Start": "c26ec2e08ab8439ea92860d10fa4bf7e",
+      "End": "07ba3c9729ee499da7f7975215acc1c6",
+      "Id": "34cf21481cdf4370be54b66b923df1e5",
       "IsHidden": "False"
     }
   ],
@@ -5323,14 +6727,14 @@
       ]
     },
     {
-      "Name": "Cubes_34036.svg",
+      "Name": "Cubes_46033.svg",
       "ReferenceType": "External",
       "Nodes": [
         "ecdcf16d164c4522b6329808fe196321"
       ]
     },
     {
-      "Name": "untitled.obj",
+      "Name": "stanford_bunny.obj",
       "ReferenceType": "External",
       "Nodes": [
         "b2fecd5caf8346d783a39779a1070528"
@@ -5367,15 +6771,15 @@
     },
     "Camera": {
       "Name": "_Background Preview",
-      "EyeX": 22.61902618408203,
-      "EyeY": 19.424129486083984,
-      "EyeZ": -8.576004028320312,
-      "LookX": -16.15061378479004,
-      "LookY": -22.31319808959961,
-      "LookZ": 7.360130310058594,
-      "UpX": -0.7121458649635315,
-      "UpY": 0.6225138902664185,
-      "UpZ": 0.32453760504722595
+      "EyeX": 6.660167217254639,
+      "EyeY": 2.7253572940826416,
+      "EyeZ": 3.3512816429138184,
+      "LookX": 0.0,
+      "LookY": -1.8247244358062744,
+      "LookZ": 0.0,
+      "UpX": 0.0,
+      "UpY": 0.0,
+      "UpZ": -1.0
     },
     "ConnectorPins": [],
     "NodeViews": [
@@ -6106,8 +7510,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": 2844.7755662965383,
-        "Y": -1918.2740981684535
+        "X": 2922.155461447504,
+        "Y": -2042.9751119660796
       },
       {
         "Id": "3c7268e0dd3f4c32a44e7789a442cf8c",
@@ -6118,16 +7522,6 @@
         "ShowGeometry": true,
         "X": 2737.7216802825656,
         "Y": -1599.818046306775
-      },
-      {
-        "Id": "1f0f86ea17ae4e899eb3d3af0a19d47d",
-        "Name": "Mesh.Edges",
-        "IsSetAsInput": false,
-        "IsSetAsOutput": false,
-        "Excluded": false,
-        "ShowGeometry": false,
-        "X": 2535.730910129877,
-        "Y": -2280.3866073897902
       },
       {
         "Id": "aa2282c2fcfa4f0da5ca4036b90c0dcd",
@@ -6166,8 +7560,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": true,
-        "X": 2114.519506068647,
-        "Y": -2041.9204504792551
+        "X": 2034.3164676596884,
+        "Y": -2160.013499481385
       },
       {
         "Id": "a7206f762233471d9da1701cc2b22472",
@@ -6214,7 +7608,7 @@
         "Name": "Hatch2026",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
-        "Excluded": false,
+        "Excluded": true,
         "ShowGeometry": true,
         "X": 3769.9160179955993,
         "Y": -1964.4880977589096
@@ -6226,8 +7620,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": 2847.682404024238,
-        "Y": -2232.087090110066
+        "X": 2778.4449236996625,
+        "Y": -2319.020697489169
       },
       {
         "Id": "12935bf51dba43e1ad477de20d811b16",
@@ -6236,8 +7630,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": true,
-        "X": 3312.6057559774617,
-        "Y": -1850.6989574953154
+        "X": 3046.1636479148233,
+        "Y": -1804.8309433299492
       },
       {
         "Id": "6297b609f26a4a35aa05113a65b691c5",
@@ -6246,8 +7640,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": 3960.8595411433143,
-        "Y": -1217.928868288304
+        "X": 4011.3655115021156,
+        "Y": -1221.187317988872
       },
       {
         "Id": "d238a2945afc486cb473138194d652ab",
@@ -6286,8 +7680,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": 3676.9453890557916,
-        "Y": -1440.9610371830913
+        "X": 4137.4906695181035,
+        "Y": -1883.5629950299885
       },
       {
         "Id": "49fa0624fdc541889890279fa9e532b6",
@@ -6316,8 +7710,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": 3321.5089873501647,
-        "Y": -2463.46043058841
+        "X": 3456.682017719623,
+        "Y": -2466.003151470561
       },
       {
         "Id": "530473b432e04c5bb571f205d33db9f9",
@@ -6326,8 +7720,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": true,
-        "X": 3073.750052815373,
-        "Y": -2384.8510323653095
+        "X": 3379.5885109425426,
+        "Y": -2575.9444982454506
       },
       {
         "Id": "6ac804305deb40e5beb7b18a8c747ed2",
@@ -6336,8 +7730,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": true,
-        "X": 3526.4010092318476,
-        "Y": -1744.1382423180144
+        "X": 3562.4062957308133,
+        "Y": -1847.6534410025408
       },
       {
         "Id": "9eb2bfbcb7f84b07b15488c092b289cf",
@@ -6425,9 +7819,9 @@
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
-        "ShowGeometry": true,
+        "ShowGeometry": false,
         "X": 6295.988902650274,
-        "Y": -1384.9365085923928
+        "Y": -1387.3093402238558
       },
       {
         "Id": "ecdcf16d164c4522b6329808fe196321",
@@ -6506,8 +7900,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": true,
-        "X": -1900.6234562806424,
-        "Y": -2273.160875408227
+        "X": -2534.4833133097463,
+        "Y": -2383.584425162166
       },
       {
         "Id": "4243960fd3e74d68b5eebfe5c2a69306",
@@ -6516,8 +7910,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": -1319.9699455272487,
-        "Y": -2269.3526076121966
+        "X": -1953.829802556353,
+        "Y": -2379.7761573661355
       },
       {
         "Id": "348f3a0e85d94144a42afe9c3854b6f4",
@@ -6526,8 +7920,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": -1451.000927383784,
-        "Y": -2025.616655347592
+        "X": -2084.8607844128883,
+        "Y": -2136.040205101531
       },
       {
         "Id": "19c6d3e957da4f8a9b1286d4653dc463",
@@ -6536,8 +7930,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": -894.8064799228268,
-        "Y": -2270.2689081846197
+        "X": -1528.666336951931,
+        "Y": -2380.6924579385586
       },
       {
         "Id": "a202042e0ec34830ac5f92eac1d322a2",
@@ -6546,8 +7940,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": -1163.2952595320255,
-        "Y": -2098.5109828273003
+        "X": -1797.1551165611297,
+        "Y": -2208.934532581239
       },
       {
         "Id": "c76879d5c7c84bb3a7923a931f4569cf",
@@ -6556,8 +7950,8 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": -561.2730715607374,
-        "Y": -2178.6388509422873
+        "X": -938.5863239421526,
+        "Y": -2287.491622944285
       },
       {
         "Id": "da76b519affa4eb7868899852b82a53d",
@@ -6566,8 +7960,368 @@
         "IsSetAsOutput": false,
         "Excluded": false,
         "ShowGeometry": false,
-        "X": -827.0,
-        "Y": -2021.0
+        "X": -1401.0483036904823,
+        "Y": -2147.5525079576123
+      },
+      {
+        "Id": "2f2b8bb6db2e4014bc4e208811ce093a",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 3813.0,
+        "Y": -925.0
+      },
+      {
+        "Id": "f182678bd0e844e6b20c694ff09d830c",
+        "Name": "String",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -2462.794720622248,
+        "Y": -2600.539951864604
+      },
+      {
+        "Id": "ad0999693f34433681db1c0a464c02b7",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": -156.2092936411616,
+        "Y": -2218.979800276318
+      },
+      {
+        "Id": "acc3dfce113845ca9ea675e034d5e39a",
+        "Name": "Mesh.BoundingBox",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -2134.1964498748707,
+        "Y": -3042.0774734294955
+      },
+      {
+        "Id": "056dc9789ba44d3e9b927517912620c3",
+        "Name": "BoundingBox.MinPoint",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -1840.211674555942,
+        "Y": -3146.7647348845285
+      },
+      {
+        "Id": "239d34750482496980ba8ac876de6a89",
+        "Name": "BoundingBox.MaxPoint",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -1840.2116745559426,
+        "Y": -3014.830104009692
+      },
+      {
+        "Id": "9cc1e4f93743413284b1b73e9d66faae",
+        "Name": "Line.ByStartPointEndPoint",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -1528.493520918359,
+        "Y": -3111.1054556317936
+      },
+      {
+        "Id": "009e50160696417bbecbdac053fff861",
+        "Name": "Curve.PointAtParameter",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -1207.2613761796279,
+        "Y": -3113.9735997812463
+      },
+      {
+        "Id": "0d516fd4337f4128ab40e2c06458d083",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -1374.3292153150746,
+        "Y": -2959.774949024934
+      },
+      {
+        "Id": "ebbbd5cc059c46b781f84e8da5707edb",
+        "Name": "Vector.ByTwoPoints",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -1043.777159660809,
+        "Y": -2913.203509319539
+      },
+      {
+        "Id": "fa950f454387441bb9e594f6cabbfa29",
+        "Name": "Point.ByCoordinates",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -1396.5588900435228,
+        "Y": -2814.252536163412
+      },
+      {
+        "Id": "aeb92be9770f4dd7b21e41e44a79fcf1",
+        "Name": "Mesh.Translate",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": -1114.8562773776694,
+        "Y": -2482.1659823099158
+      },
+      {
+        "Id": "966b66d87dbc436ba7c1696c820d9239",
+        "Name": "Mesh.Rotate",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": -456.8860408264636,
+        "Y": -2554.3824367419697
+      },
+      {
+        "Id": "2769859cc86749fba0c3e9c3fd9f7559",
+        "Name": "Vector.XAxis",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": -659.1454453853898,
+        "Y": -2584.7038391885926
+      },
+      {
+        "Id": "5eca6a3caca84279a2a4c28cf50bfb80",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": -644.7764183167437,
+        "Y": -2449.4620160170207
+      },
+      {
+        "Id": "df3604000a4a4c78ab2326827b540831",
+        "Name": "Math.RemapRange",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 3197.231395513908,
+        "Y": -2349.267764575019
+      },
+      {
+        "Id": "81dff9e244254d8aa2bfac9ab2154cf0",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 2912.887528435079,
+        "Y": -2197.5182281744474
+      },
+      {
+        "Id": "8ec77ddc3b014666a30e21e5056df23b",
+        "Name": "List.Flatten",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 2347.5961445912144,
+        "Y": -2136.8622123367027
+      },
+      {
+        "Id": "1e6620e169264f64adf079e0cb4776a7",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 2170.0,
+        "Y": -2310.0
+      },
+      {
+        "Id": "33288e86c2ed444cb9398d2ddea880b5",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 5200.683308735013,
+        "Y": -2300.7270349805744
+      },
+      {
+        "Id": "8cb6019c670b4359b152acfa9cf15f3f",
+        "Name": "List.GetItemAtIndex",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": 5505.614953504606,
+        "Y": -2511.754697640626
+      },
+      {
+        "Id": "3ae56026ed9d4765af0edbff1ea4702a",
+        "Name": "NurbsCurve.ByPoints",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": 5770.969356875319,
+        "Y": -2509.5249408791383
+      },
+      {
+        "Id": "d064c66439fd4c3999e8cf0e618aceff",
+        "Name": "List.Shuffle",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": 5001.332235547011,
+        "Y": -2532.2348826103835
+      },
+      {
+        "Id": "1ba83ed1883f42639159faf41597cb95",
+        "Name": "Math.Ceiling",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 4975.983844079127,
+        "Y": -2297.7962355443183
+      },
+      {
+        "Id": "e63151cee7644f359b66cbed4c28b0c4",
+        "Name": "Math.RemapRange",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 4738.174665631552,
+        "Y": -2299.2391584087677
+      },
+      {
+        "Id": "5d2f306114c441f29ef8baf4199c41d2",
+        "Name": "List.Flatten",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": 4687.662483316719,
+        "Y": -2614.6421439542983
+      },
+      {
+        "Id": "082845c271e7441b9570f3e07a3bc3f0",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 4619.432968119382,
+        "Y": -2444.759634294736
+      },
+      {
+        "Id": "ff4ba50b8ee242d3a78ca910a00a0ce7",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 4533.9326803385775,
+        "Y": -2176.8198336637647
+      },
+      {
+        "Id": "6517a386b5604aa7ae83d8969c4e9881",
+        "Name": "Curve.PointAtParameter",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": 4385.8906421454485,
+        "Y": -2614.7556267595196
+      },
+      {
+        "Id": "989916e4609649e18b791a5868eb1a71",
+        "Name": "Surface.PerimeterCurves",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": 4087.354325882814,
+        "Y": -2647.009092077846
+      },
+      {
+        "Id": "3f3353a7ab824a12b26104fd12abaa91",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": false,
+        "X": 4115.686944123161,
+        "Y": -2507.8057215861713
+      },
+      {
+        "Id": "fc855a1289b24712a3583606263a7b94",
+        "Name": "Geometry.Translate",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 6409.08634423076,
+        "Y": -2355.2033979845396
+      },
+      {
+        "Id": "ad34a0f301bf4048b117e9c77ecc175a",
+        "Name": "Code Block",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 6041.978206936595,
+        "Y": -2215.826151676086
+      },
+      {
+        "Id": "4523039bbbee4924add7c9bad06a0b2c",
+        "Name": "PolyCurve.ByPoints",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 6087.353463745532,
+        "Y": -2580.157564183661
+      },
+      {
+        "Id": "dfb7d0905685448da8fdb890a42d99fd",
+        "Name": "PolyCurve.Curves",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 6612.916750175003,
+        "Y": -2501.510326546947
+      },
+      {
+        "Id": "c49d0e5c940e403c818ca1cc87b5fd77",
+        "Name": "List.Flatten",
+        "IsSetAsInput": false,
+        "IsSetAsOutput": false,
+        "Excluded": false,
+        "ShowGeometry": true,
+        "X": 6963.708397411775,
+        "Y": -2505.255433101076
       }
     ],
     "Annotations": [
@@ -6640,7 +8394,46 @@
         "FontSize": 36.0,
         "GroupStyleId": "00000000-0000-0000-0000-000000000000",
         "InitialTop": -1346.191288888305,
-        "InitialHeight": 682.7109013191724,
+        "InitialHeight": 683.6908442862782,
+        "TextblockHeight": 63.333333333333336,
+        "IsOptionalInPortsCollapsed": false,
+        "IsUnconnectedOutPortsCollapsed": false,
+        "HasToggledOptionalInPorts": false,
+        "HasToggledUnconnectedOutPorts": false,
+        "Background": "#FFC1D676"
+      },
+      {
+        "Id": "8a8de348e46f4e6ea9957d92bd13cf36",
+        "Title": "Title <Double click here to edit group title>",
+        "DescriptionText": "Description <Double click here to edit group description>",
+        "IsExpanded": true,
+        "WidthAdjustment": 0.0,
+        "HeightAdjustment": 0.0,
+        "UserSetWidth": 0.0,
+        "UserSetHeight": 0.0,
+        "Nodes": [
+          "33288e86c2ed444cb9398d2ddea880b5",
+          "8cb6019c670b4359b152acfa9cf15f3f",
+          "3ae56026ed9d4765af0edbff1ea4702a",
+          "d064c66439fd4c3999e8cf0e618aceff",
+          "1ba83ed1883f42639159faf41597cb95",
+          "e63151cee7644f359b66cbed4c28b0c4",
+          "5d2f306114c441f29ef8baf4199c41d2",
+          "082845c271e7441b9570f3e07a3bc3f0",
+          "ff4ba50b8ee242d3a78ca910a00a0ce7",
+          "6517a386b5604aa7ae83d8969c4e9881",
+          "989916e4609649e18b791a5868eb1a71",
+          "3f3353a7ab824a12b26104fd12abaa91"
+        ],
+        "HasNestedGroups": false,
+        "Left": 4077.354325882814,
+        "Top": -2720.3424254111796,
+        "Width": 1938.281697659172,
+        "Height": 675.8559250807484,
+        "FontSize": 36.0,
+        "GroupStyleId": "00000000-0000-0000-0000-000000000000",
+        "InitialTop": -2647.009092077846,
+        "InitialHeight": 632.5225917474149,
         "TextblockHeight": 63.333333333333336,
         "IsOptionalInPortsCollapsed": false,
         "IsUnconnectedOutPortsCollapsed": false,
@@ -6649,8 +8442,8 @@
         "Background": "#FFC1D676"
       }
     ],
-    "X": -2543.4109746675863,
-    "Y": 1770.4174594920432,
-    "Zoom": 0.860361462609782
+    "X": -2442.830584264042,
+    "Y": 1362.5487252365922,
+    "Zoom": 0.53403019943314
   }
 }
