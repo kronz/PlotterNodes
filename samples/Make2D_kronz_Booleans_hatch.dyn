@@ -2493,11 +2493,11 @@
         "FollowBackgroundCamera": true,
         "ShowSettingsPanel": true,
         "Camera": {
-          "EyeX": 6.660167217254639,
-          "EyeY": 2.7253572940826416,
-          "EyeZ": 3.3512816429138184,
+          "EyeX": 7.613266468048096,
+          "EyeY": 2.212655782699585,
+          "EyeZ": -6.758162498474121,
           "LookX": 0.0,
-          "LookY": -1.8247244358062744,
+          "LookY": -1.3120176792144775,
           "LookZ": 0.0,
           "UpX": 0.0,
           "UpY": 0.0,
@@ -6601,12 +6601,6 @@
       "IsHidden": "False"
     },
     {
-      "Start": "a1b52cdb6f904503b5051beb96b3ba1f",
-      "End": "528d391637d94e17a532c59c6914d8e2",
-      "Id": "ec7c8c45b8de455fae001f612340d1b3",
-      "IsHidden": "False"
-    },
-    {
       "Start": "a6d9e1ca8bb0455cbfa5415293275b61",
       "End": "024030d0dc674be4859135ca168fec6e",
       "Id": "aea2370da356469d9b5c6232b0b0ab1b",
@@ -6679,6 +6673,12 @@
       "IsHidden": "False"
     },
     {
+      "Start": "317c3ab3e04a4029beb9c589a9820aad",
+      "End": "528d391637d94e17a532c59c6914d8e2",
+      "Id": "dd4a34c77a59439f9351ded2ffb794ba",
+      "IsHidden": "False"
+    },
+    {
       "Start": "c26ec2e08ab8439ea92860d10fa4bf7e",
       "End": "07ba3c9729ee499da7f7975215acc1c6",
       "Id": "34cf21481cdf4370be54b66b923df1e5",
@@ -6727,7 +6727,7 @@
       ]
     },
     {
-      "Name": "Cubes_46033.svg",
+      "Name": "Cubes_34934.svg",
       "ReferenceType": "External",
       "Nodes": [
         "ecdcf16d164c4522b6329808fe196321"
@@ -6771,11 +6771,11 @@
     },
     "Camera": {
       "Name": "_Background Preview",
-      "EyeX": 6.660167217254639,
-      "EyeY": 2.7253572940826416,
-      "EyeZ": 3.3512816429138184,
+      "EyeX": 7.613266468048096,
+      "EyeY": 2.212655782699585,
+      "EyeZ": -6.758162498474121,
       "LookX": 0.0,
-      "LookY": -1.8247244358062744,
+      "LookY": -1.3120176792144775,
       "LookZ": 0.0,
       "UpX": 0.0,
       "UpY": 0.0,
@@ -8433,7 +8433,7 @@
         "FontSize": 36.0,
         "GroupStyleId": "00000000-0000-0000-0000-000000000000",
         "InitialTop": -2647.009092077846,
-        "InitialHeight": 632.5225917474149,
+        "InitialHeight": 615.1892584140815,
         "TextblockHeight": 63.333333333333336,
         "IsOptionalInPortsCollapsed": false,
         "IsUnconnectedOutPortsCollapsed": false,
@@ -8442,8 +8442,8 @@
         "Background": "#FFC1D676"
       }
     ],
-    "X": -2442.830584264042,
-    "Y": 1362.5487252365922,
+    "X": -3170.830584264042,
+    "Y": 1905.8820585699254,
     "Zoom": 0.53403019943314
   }
 }

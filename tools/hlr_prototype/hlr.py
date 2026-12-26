@@ -55,6 +55,7 @@ class View:
         self.eye = eye if eye is not None else (0.0, 0.0, 0.0)
         self.image_distance = image_distance
         self.fov = fov
+        self.focal = image_distance * math.tan(math.radians(60.0) * 0.5) / math.tan(math.radians(fov) * 0.5) if perspective else 1.0
 
     def to_eye(self, p):
         """Eye space: x right, y up, z = distance along the view axis (positive in front)."""
@@ -72,7 +73,7 @@ class View:
         in screen space over a triangle (depth for parallel, -1/z for perspective)."""
         if self.perspective:
             z = e[2]
-            s = self.image_distance / z
+            s = self.focal / z
             return (e[0] * s, e[1] * s, -1.0 / z)
         return (e[0], e[1], e[2])
 

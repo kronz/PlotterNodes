@@ -29,6 +29,8 @@ namespace Plotter.Internal
         public readonly Vec3 Eye;       // perspective: eye point; parallel: drawing origin
         public readonly double ImageDistance;   // perspective: eye to image plane
         public readonly double FieldOfView;     // perspective: full angle of the square window, degrees
+        public readonly double FocalLength;     // perspective: effective projection distance (ImageDistance at 60 deg)
+        private const double ReferenceFov = 60.0;
 
         private HlView(bool perspective, Vec3 forward, Vec3 right, Vec3 up, Vec3 eye, double imageDistance, double fov)
         {
@@ -39,6 +41,7 @@ namespace Plotter.Internal
             Eye = eye;
             ImageDistance = imageDistance;
             FieldOfView = fov;
+            FocalLength = perspective ? imageDistance * Math.Tan(ReferenceFov * Math.PI / 360.0) / Math.Tan(fov * Math.PI / 360.0) : 1.0;
         }
 
         /// <summary>Parallel projection along <paramref name="direction"/>; drawing origin at <paramref name="origin"/>.</summary>
@@ -94,7 +97,7 @@ namespace Plotter.Internal
         public Vec3 Project(Vec3 e)
         {
             if (!Perspective) return e;
-            var s = ImageDistance / e.Z;
+            var s = FocalLength / e.Z;
             return new Vec3(e.X * s, e.Y * s, -1.0 / e.Z);
         }
 
@@ -116,8 +119,8 @@ namespace Plotter.Internal
             return planes;
         }
 
-        /// <summary>Half size of the square window on the image plane (perspective only).</summary>
-        public double WindowHalfSize => Perspective ? ImageDistance * Math.Tan(FieldOfView * Math.PI / 360.0) : 0;
+        /// <summary>Half size of the square window on the image plane (perspective only, fixed across FOV).</summary>
+        public double WindowHalfSize => Perspective ? ImageDistance * Math.Tan(ReferenceFov * Math.PI / 360.0) : 0;
     }
 
     /// <summary>A triangle mesh body: vertices plus three indices per triangle.</summary>
@@ -399,6 +402,11 @@ namespace Plotter.Internal
                     {
                         if (sj == si || !seen.Add(sj)) continue;
                         var o = segs[sj];
+                        var pad = eps2 * 10;
+                        if (Math.Max(s.Ax, s.Bx) < Math.Min(o.Ax, o.Bx) - pad ||
+                            Math.Min(s.Ax, s.Bx) > Math.Max(o.Ax, o.Bx) + pad ||
+                            Math.Max(s.Ay, s.By) < Math.Min(o.Ay, o.By) - pad ||
+                            Math.Min(s.Ay, s.By) > Math.Max(o.Ay, o.By) + pad) continue;
                         var rx = s.Bx - s.Ax; var ry = s.By - s.Ay;
                         var qx = o.Bx - o.Ax; var qy = o.By - o.Ay;
                         var den = rx * qy - ry * qx;
@@ -1243,8 +1251,10 @@ namespace Plotter.Internal
             for (var i = 0; i < pieces.Count; i++)
             {
                 var p = pieces[i];
-                AddEnd(ends, ((long)Math.Round(p.Ax * inv), (long)Math.Round(p.Ay * inv)), i);
-                AddEnd(ends, ((long)Math.Round(p.Bx * inv), (long)Math.Round(p.By * inv)), i);
+                var ka = ((long)Math.Round(p.Ax * inv), (long)Math.Round(p.Ay * inv));
+                var kb = ((long)Math.Round(p.Bx * inv), (long)Math.Round(p.By * inv));
+                AddEnd(ends, ka, i);
+                if (kb != ka) AddEnd(ends, kb, i);
             }
             var used = new bool[pieces.Count];
             var pts = new LinkedList<Vec2>();
@@ -1421,19 +1431,27 @@ namespace Plotter.Internal
         private static List<Piece> RemoveOverlaps(List<Piece> pieces, double gap)
         {
             if (gap <= 0 || pieces.Count < 2) return pieces;
-            var order = new int[pieces.Count];
-            var len = new double[pieces.Count];
+            // Free curves are intentional user geometry, not mesh tessellation artifacts;
+            // exact duplicates and collinear overlaps are already collapsed by Dedupe.
+            var meshIndices = new List<int>();
+            var keep = new bool[pieces.Count];
             for (var i = 0; i < pieces.Count; i++)
             {
-                order[i] = i;
-                var p = pieces[i];
-                len[i] = -((p.Bx - p.Ax) * (p.Bx - p.Ax) + (p.By - p.Ay) * (p.By - p.Ay));
+                if (pieces[i].Kind == LineKind.Curve) keep[i] = true;
+                else meshIndices.Add(i);
+            }
+            if (meshIndices.Count < 2) return pieces;
+            var order = meshIndices.ToArray();
+            var len = new double[order.Length];
+            for (var k = 0; k < order.Length; k++)
+            {
+                var p = pieces[order[k]];
+                len[k] = -((p.Bx - p.Ax) * (p.Bx - p.Ax) + (p.By - p.Ay) * (p.By - p.Ay));
             }
             Array.Sort(len, order);
             // Strict: both pieces are lines of the drawing, so a piece is only a repeat of another
             // when it is close and short beside it, not merely somewhere near it.
             var grid = new SegGrid(gap, strict: true);
-            var keep = new bool[pieces.Count];
             foreach (var i in order)
             {
                 var p = pieces[i];

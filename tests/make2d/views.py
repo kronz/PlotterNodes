@@ -34,7 +34,8 @@ class View:
             d = spec.get("imageDistance", 0) or 0
             self.d = d if d > 0 else float(np.linalg.norm(target - self.eye))
             fov = min(170.0, max(1.0, spec.get("fov", 60)))
-            self.half = self.d * math.tan(math.radians(fov) / 2)
+            self.half = self.d * math.tan(math.radians(60.0) / 2)
+            self.focal = self.half / math.tan(math.radians(fov) / 2)
         else:
             self.eye = np.zeros(3)
             self.f, self.r, self.u = _basis(np.asarray(spec["direction"], float), spec.get("up"))
@@ -52,7 +53,7 @@ class View:
         z = e[..., 2]
         ok = z > 1e-9
         zz = np.where(ok, z, 1.0)
-        s = np.stack([e[..., 0] * self.d / zz, e[..., 1] * self.d / zz], -1)
+        s = np.stack([e[..., 0] * self.focal / zz, e[..., 1] * self.focal / zz], -1)
         ok &= (np.abs(s[..., 0]) <= self.half) & (np.abs(s[..., 1]) <= self.half)
         return s, ok
 

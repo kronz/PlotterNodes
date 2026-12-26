@@ -272,10 +272,10 @@ namespace Plotter
 
         /// <summary>
         /// Perspective drawing of geometry from a camera with hidden lines removed (Rhino's
-        /// Make2D in a perspective viewport). Lines are drawn where they pierce the image plane,
-        /// a plane perpendicular to the eye-target line at imagePlaneDistance from the eye, so
-        /// objects at that distance appear at true size. The field of view clips the drawing to
-        /// a square window; Frame returns it.
+        /// Make2D in a perspective viewport). Lines are drawn on a square image window (returned
+        /// by Frame) sized to imagePlaneDistance * tan(30 deg) in half-width, so at the default
+        /// 60 deg fieldOfView objects at imagePlaneDistance appear at true size. Narrower
+        /// fieldOfView zooms in; wider zooms out.
         /// </summary>
         /// <param name="geometry">Solids, surfaces, polysurfaces, meshes and curves (nested lists allowed).</param>
         /// <param name="eyePoint">Camera position.</param>

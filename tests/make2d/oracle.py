@@ -62,7 +62,7 @@ def contour_segments(surface, frame, view):
 def background_on_side(shape, view, x, y):
     """True when the sight ray through drawing point (x, y) hits nothing (empty background)."""
     if view.perspective:
-        d = view.f * view.d + view.r * x + view.u * y
+        d = view.f * view.focal + view.r * x + view.u * y
         d = d / np.linalg.norm(d)
         start = view.eye
     else:
