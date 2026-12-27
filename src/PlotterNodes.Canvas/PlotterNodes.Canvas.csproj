@@ -97,10 +97,12 @@
     <ItemGroup>
       <_CanvasBin Include="$(OutDir)PlotterNodes.Canvas.dll;$(OutDir)PlotterNodes.Canvas.xml;$(OutDir)PlotterNodes.Canvas.pdb" />
       <_CanvasExtra Include="$(MSBuildThisFileDirectory)..\..\samples\Canvas3D\*.dyn" />
+      <_CanvasExtensions Include="$(MSBuildThisFileDirectory)Extensions\*_ViewExtensionDefinition.xml" />
     </ItemGroup>
     <MakeDir Directories="$(PackageDir)bin;$(PackageDir)extra\Canvas3D" />
     <Copy SourceFiles="@(_CanvasBin)" DestinationFolder="$(PackageDir)bin" SkipUnchangedFiles="true" Condition="Exists('%(FullPath)')" />
     <Copy SourceFiles="@(_CanvasExtra)" DestinationFolder="$(PackageDir)extra\Canvas3D" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(_CanvasExtensions)" DestinationFolder="$(PackageDir)extra" SkipUnchangedFiles="true" />
     <Message Importance="high" Text="Canvas 3D assembled into $(PackageDir)bin" />
   </Target>
 

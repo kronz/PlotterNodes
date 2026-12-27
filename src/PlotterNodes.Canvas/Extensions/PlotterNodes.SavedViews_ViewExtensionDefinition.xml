@@ -1,0 +1,4 @@
+<ViewExtensionDefinition>
+  <AssemblyPath>..\bin\PlotterNodes.Canvas.dll</AssemblyPath>
+  <TypeName>Plotter.Canvas.SavedViewsExtension</TypeName>
+</ViewExtensionDefinition>
