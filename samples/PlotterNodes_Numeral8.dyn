@@ -1,5 +1,5 @@
 {
-  "Uuid": "87a8b893-0b46-4cba-ad02-757b728de21b",
+  "Uuid": "2efee6f1-8c3c-4af1-a032-93e8a7d89262",
   "IsCustomNode": false,
   "Description": "PlotterNodes sample: a numeral built from Dynamo circles, radiating concentric rings, hatch fill, pen layers and AxiDraw SVG export.",
   "Name": "PlotterNodes_Numeral8",
@@ -20,12 +20,12 @@
   "Nodes": [
     {
       "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
-      "Id": "cc322c9f835b48a5a18cc665e29020d8",
+      "Id": "116d29ce0d5a44228d5ceaff0b6246c7",
       "NodeType": "CodeBlockNode",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "914491f21ce44591a0fb2fbea98af505",
+          "Id": "12ae72dce20f46969b0d7deb1372b28c",
           "Name": "outer",
           "Description": "Value of expression at line 1",
           "UsingDefaultValue": false,
@@ -34,7 +34,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "a77ffadaa0f341bc9435680ed82da6c0",
+          "Id": "9934740b2210447184930923fddefa20",
           "Name": "holes",
           "Description": "Value of expression at line 2",
           "UsingDefaultValue": false,
@@ -51,10 +51,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Shape.ByCurves@Autodesk.DesignScript.Geometry.Curve[],double,double",
-      "Id": "db719b8a11e743769207c7d16168505b",
+      "Id": "5eb3e2b745ea4d6fa10571ad3d8a9355",
       "Inputs": [
         {
-          "Id": "6e991351be3d4fc587c9ccbe1de03c94",
+          "Id": "cffa0916d83a4274bd3e1ddae006b7a2",
           "Name": "curves",
           "Description": "Curve[]",
           "UsingDefaultValue": false,
@@ -63,7 +63,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "795426a28d33482e916c39d780d2c70d",
+          "Id": "c00cacb3df6c44dba5fbbfff2ce299bf",
           "Name": "segmentLength",
           "Description": "double\nDefault value : 0.5",
           "UsingDefaultValue": true,
@@ -72,7 +72,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "034035024b9f498cbdc5eee182847245",
+          "Id": "7afbae10e8624ab9a3b85eee65291536",
           "Name": "joinTolerance",
           "Description": "double\nDefault value : 0.01",
           "UsingDefaultValue": true,
@@ -83,7 +83,7 @@
       ],
       "Outputs": [
         {
-          "Id": "7c1fb7c3f6624e29bf26750091cd38c0",
+          "Id": "7e3c320f6f9d456593890db5113df1cc",
           "Name": "Shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -99,10 +99,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Shape.ByCurves@Autodesk.DesignScript.Geometry.Curve[],double,double",
-      "Id": "526938029f964c55b0325c3ae3b617b6",
+      "Id": "e3fcf69a146d46d7a1f6b0aabd985c69",
       "Inputs": [
         {
-          "Id": "4755914b0cc6454983c74bad209e453a",
+          "Id": "42c4ed5a638347bf8802c97a8184172b",
           "Name": "curves",
           "Description": "Curve[]",
           "UsingDefaultValue": false,
@@ -111,7 +111,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "df1e9c43ba4e47a79ca61b2aec968fa8",
+          "Id": "4c077b75ca914587801e705feefb0040",
           "Name": "segmentLength",
           "Description": "double\nDefault value : 0.5",
           "UsingDefaultValue": true,
@@ -120,7 +120,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "01070dfb1cd7485cbd740f06fce660b6",
+          "Id": "91420254dfdb439c9ca6f50424fab8fd",
           "Name": "joinTolerance",
           "Description": "double\nDefault value : 0.01",
           "UsingDefaultValue": true,
@@ -131,7 +131,7 @@
       ],
       "Outputs": [
         {
-          "Id": "d0db1c4f750847a28c740533e94fd934",
+          "Id": "de3ec09a774741e897f410f768eb1770",
           "Name": "Shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -147,10 +147,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Shape.Union@Plotter.Shape[],double",
-      "Id": "8e23ea8ce60a4980b4ba7c3acbf77928",
+      "Id": "55a37ff34df049fdb5b449fd3fb36cfc",
       "Inputs": [
         {
-          "Id": "3c038f875efe4376bfbcdba107ca26fc",
+          "Id": "93c5215e6df44a649614564ef91736dc",
           "Name": "shapes",
           "Description": "Shape[]",
           "UsingDefaultValue": false,
@@ -159,7 +159,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "997d1801acfa4722bc5360f59e0f0f7f",
+          "Id": "2e3d1312efde4e5589ffb96586ba317a",
           "Name": "resolution",
           "Description": "double\nDefault value : 0.25",
           "UsingDefaultValue": true,
@@ -170,7 +170,7 @@
       ],
       "Outputs": [
         {
-          "Id": "290f3a0add1441fd90e21ecf5626ac93",
+          "Id": "a360d3e43484448d8bbbb72894743857",
           "Name": "Shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -185,11 +185,11 @@
     {
       "ConcreteType": "CoreNodeModels.CreateList, CoreNodeModels",
       "VariableInputPorts": true,
-      "Id": "e0963d605b0f40ccbb8e6885c1bc69cc",
+      "Id": "bbe9239efa5041e3b0333c640714473b",
       "NodeType": "ExtensionNode",
       "Inputs": [
         {
-          "Id": "bbe4ad073fe548898008a2231dcf20b8",
+          "Id": "f5134da886044e71971763d8c74b8327",
           "Name": "item0",
           "Description": "Item Index #0",
           "UsingDefaultValue": false,
@@ -198,7 +198,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "b2a18f82744544b49eabd7e4b0a182f3",
+          "Id": "3985fc94214b4db38d6095d014f08b62",
           "Name": "item1",
           "Description": "Item Index #1",
           "UsingDefaultValue": false,
@@ -209,7 +209,7 @@
       ],
       "Outputs": [
         {
-          "Id": "fb4f66aede0f4f57b424e9719792ed85",
+          "Id": "3a8dbb17dc63412eb9757d06bba6a2cc",
           "Name": "list",
           "Description": "A list (type: var[]..[])",
           "UsingDefaultValue": false,
@@ -225,10 +225,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Shape.Combine@Plotter.Shape[]",
-      "Id": "11d8c4ba91074632bd1a4721bd2c2647",
+      "Id": "2f5a854811d644c595771f2d5802c501",
       "Inputs": [
         {
-          "Id": "c5c87883d33a433991310fa903d1726b",
+          "Id": "9bf2ad57abda402bab98f8262c942c17",
           "Name": "shapes",
           "Description": "Shape[]",
           "UsingDefaultValue": false,
@@ -239,7 +239,7 @@
       ],
       "Outputs": [
         {
-          "Id": "197c2fc0698f457da91f234c6197c1bd",
+          "Id": "b470c284a22c46f78183b4983e898f3f",
           "Name": "Shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -253,12 +253,12 @@
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
-      "Id": "3a4c32ddf0b847e5b899c5135c5daa6f",
+      "Id": "4ffb055eff764da0b0014ae6fa0e93fa",
       "NodeType": "CodeBlockNode",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "d62f55aadcb74af3bf0d00b0bd058017",
+          "Id": "f9e884355721448d900560e93e1f1d76",
           "Name": "count",
           "Description": "Value of expression at line 1",
           "UsingDefaultValue": false,
@@ -267,7 +267,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "235c9f8eb62f433d9c6dabf5c77f55ec",
+          "Id": "819986224de9480d8c8865d7e9063d12",
           "Name": "firstOffset",
           "Description": "Value of expression at line 2",
           "UsingDefaultValue": false,
@@ -288,11 +288,11 @@
       "MinimumValue": 2.0,
       "StepValue": 0.5,
       "InputValue": 5.5,
-      "Id": "54efc5141f0e4ee9828b25d60df7834f",
+      "Id": "e4d48eb86ffd4dff8bbd57a8005743a5",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "77221a6662b44b19b27bc2194f4fea09",
+          "Id": "d2f0520fcaae48d099d3ca962303c0d9",
           "Name": "",
           "Description": "Double",
           "UsingDefaultValue": false,
@@ -308,10 +308,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Shape.Rings@int,double,double,double",
-      "Id": "920a4c4f37964c058f377b80acce5d84",
+      "Id": "1e0d991cfa96425981ddef119164e76a",
       "Inputs": [
         {
-          "Id": "0f91c47fe30e4e6b9719d8524d39389a",
+          "Id": "df40fb3554bf47d3ae4e7ee76a4cb7a4",
           "Name": "shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -320,7 +320,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "785c5d63911b4b339f2f81475810f9f7",
+          "Id": "ac1a1d330bc84a0484b1d50da821ee12",
           "Name": "count",
           "Description": "int\nDefault value : 5",
           "UsingDefaultValue": true,
@@ -329,7 +329,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "e66a26435a104771a301768f7809f697",
+          "Id": "5e208dea26484cc4ae888cdd9f7d5826",
           "Name": "spacing",
           "Description": "double\nDefault value : 3",
           "UsingDefaultValue": true,
@@ -338,7 +338,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "07b6522cb2294d17a68759116404518e",
+          "Id": "87f39dcd4e164dce90469ef7e599f03b",
           "Name": "firstOffset",
           "Description": "double\nDefault value : 3",
           "UsingDefaultValue": true,
@@ -347,7 +347,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "99064b5b2022445e86f7231d367c363a",
+          "Id": "d22a28f9f9964a30acedb53c33323662",
           "Name": "resolution",
           "Description": "double\nDefault value : 0.25",
           "UsingDefaultValue": true,
@@ -358,7 +358,7 @@
       ],
       "Outputs": [
         {
-          "Id": "ab87179729754448b53270c659cf17a4",
+          "Id": "6a5937afe0a2477eaf0ee6cc1a0b5c24",
           "Name": "Shape[]",
           "Description": "Shape[]",
           "UsingDefaultValue": false,
@@ -374,10 +374,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Page.Region@double,double,double",
-      "Id": "ceb46c87cb0c43f18542d8f3d355accd",
+      "Id": "25b09227760c4e8284868171f476ffbe",
       "Inputs": [
         {
-          "Id": "2799dcfb866f48dc97617ef9dff36898",
+          "Id": "edc12d4196d74cca89a99bcae42f42ca",
           "Name": "width",
           "Description": "double\nDefault value : 297",
           "UsingDefaultValue": true,
@@ -386,7 +386,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "00f69e6757454d7e8f68f0a62e45ac81",
+          "Id": "675fc626f56c49888c4183ae225404c4",
           "Name": "height",
           "Description": "double\nDefault value : 210",
           "UsingDefaultValue": true,
@@ -395,7 +395,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "616bbfbe7d594f189b2140f9c52267f8",
+          "Id": "8125db897d624186a65723097d8ec60c",
           "Name": "margin",
           "Description": "double\nDefault value : 10",
           "UsingDefaultValue": true,
@@ -406,7 +406,7 @@
       ],
       "Outputs": [
         {
-          "Id": "61ba09283b4e47469ce6568bda3f9420",
+          "Id": "0183d893649540fe87bdfead37564e1f",
           "Name": "Shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -420,12 +420,12 @@
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
-      "Id": "170c581c94b043e7a64d477e353ee0ae",
+      "Id": "442db600829a4ab4894921a955eaef4d",
       "NodeType": "CodeBlockNode",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "e66ae0f3b9ae4b48abf47a755aff07a3",
+          "Id": "1c9d114adcb44a829faf6b559dbce61d",
           "Name": "margin",
           "Description": "Value of expression at line 1",
           "UsingDefaultValue": false,
@@ -442,10 +442,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Shape.Clip@var[]..[],bool,double,double",
-      "Id": "b0e73513a7574311bc7f3f1e80d16776",
+      "Id": "c1f22351ea51451f8982171b24eb13b6",
       "Inputs": [
         {
-          "Id": "e56d6dbfc72346a4b68e3c480809a90e",
+          "Id": "649da81ab4134e8991e38813bfac6723",
           "Name": "shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -454,7 +454,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "f878c5fce9204099b0f26a124024f1d2",
+          "Id": "b16b808ba2414cb7a5e1804048314630",
           "Name": "geometry",
           "Description": "var[]..[]",
           "UsingDefaultValue": false,
@@ -463,7 +463,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "9edb65f8bd4b44089c60ac1070cb9c30",
+          "Id": "58199337951e42ceaa22c8351525eee8",
           "Name": "keepInside",
           "Description": "bool\nDefault value : false",
           "UsingDefaultValue": true,
@@ -472,7 +472,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "d0fb420ed0b04ed2acac8dbbbc920ca5",
+          "Id": "32213dfedaba40f48c5928f8afef55c4",
           "Name": "margin",
           "Description": "double\nDefault value : 0",
           "UsingDefaultValue": true,
@@ -481,7 +481,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "c67523bb93af4dc6a976db2f548c0094",
+          "Id": "92e0c48038dc4e5bb38c9c9a4975c4b7",
           "Name": "resolution",
           "Description": "double\nDefault value : 0.25",
           "UsingDefaultValue": true,
@@ -492,7 +492,7 @@
       ],
       "Outputs": [
         {
-          "Id": "7d03e8c314b5484bbb23b768bc1feca2",
+          "Id": "2a4fe6c401254022ab9607fa8c045be9",
           "Name": "Polyline[]",
           "Description": "Polyline[]",
           "UsingDefaultValue": false,
@@ -506,12 +506,12 @@
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
-      "Id": "ca6d395f28534fc292b8c782854321b1",
+      "Id": "ee39a6f52c544a41ad7130cd63ed0877",
       "NodeType": "CodeBlockNode",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "2b4b8a1881474fbc9e205ccbefd6d37d",
+          "Id": "488b2ee20b5c4e54a8d9ff21e41955c8",
           "Name": "keepInside",
           "Description": "Value of expression at line 1",
           "UsingDefaultValue": false,
@@ -528,10 +528,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Shape.Wobble@double,double,int,int",
-      "Id": "77b9345c6999496bbf397939191af6bc",
+      "Id": "8b61059ec69241bd857ddac3b7245869",
       "Inputs": [
         {
-          "Id": "19df4a0cfe0a4217afa641953ec00707",
+          "Id": "feaf27e5606a4aa6b3e7a4d30969e290",
           "Name": "shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -540,7 +540,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "82c8a35ada5248f3af25afd3c50eed5f",
+          "Id": "df5f3c528a4f465da0ec7acf2d700cfb",
           "Name": "amplitude",
           "Description": "double\nDefault value : 0.5",
           "UsingDefaultValue": true,
@@ -549,7 +549,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "248713c6b5ab404ebfde2e6227582cd8",
+          "Id": "e0091926f9874fd28f0abe4d1b746a81",
           "Name": "wavelength",
           "Description": "double\nDefault value : 10",
           "UsingDefaultValue": true,
@@ -558,7 +558,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "40099c1fbce54aac9bb50505ab774b86",
+          "Id": "e11c10433efd42068ce04ecfea39458c",
           "Name": "seed",
           "Description": "int\nDefault value : 0",
           "UsingDefaultValue": true,
@@ -567,7 +567,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "00fbd5735f044d6495d0a0cb15fff715",
+          "Id": "b1d0e2ccdd7348e9bc9e1a9cd3e507e3",
           "Name": "octaves",
           "Description": "int\nDefault value : 2",
           "UsingDefaultValue": true,
@@ -578,7 +578,7 @@
       ],
       "Outputs": [
         {
-          "Id": "0b9f6e8685634166a102a12c103c1118",
+          "Id": "f78f213562b541d98cf88b1a906da765",
           "Name": "Shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -594,10 +594,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Shape.Hatch@double,double,double,double",
-      "Id": "583f4e8992e54ded87fbadf1b8074a5e",
+      "Id": "4b6d5163e51c4a88a39ec0dc000d9623",
       "Inputs": [
         {
-          "Id": "0101c2d330e94d9da1859a5a3f3544cf",
+          "Id": "ba41e323013e486e90db094603abbd1c",
           "Name": "shape",
           "Description": "Shape",
           "UsingDefaultValue": false,
@@ -606,7 +606,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "de3253942b9f4c9193ef936fdd0b4d10",
+          "Id": "d57f080ff04745b4b2c663998f6bd9b0",
           "Name": "spacing",
           "Description": "double\nDefault value : 2",
           "UsingDefaultValue": true,
@@ -615,7 +615,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "62e9784a65e1487ebd75ba3c3578a0da",
+          "Id": "216f11807f9a4aa1a24a3261acb9e278",
           "Name": "angle",
           "Description": "double\nDefault value : 45",
           "UsingDefaultValue": true,
@@ -624,7 +624,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "7e042532c08444fe8581449e90251d25",
+          "Id": "db4261f11a10434ebaa21c181d31f645",
           "Name": "inset",
           "Description": "double\nDefault value : 0",
           "UsingDefaultValue": true,
@@ -633,7 +633,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "91c53ac9cd6e4d8f9e4cba236ac665c3",
+          "Id": "a2fa9a288f814d4abea9f846df94b4fc",
           "Name": "offset",
           "Description": "double\nDefault value : 0",
           "UsingDefaultValue": true,
@@ -644,7 +644,7 @@
       ],
       "Outputs": [
         {
-          "Id": "bd36668b73a844418f760fb33e4a61bd",
+          "Id": "2756a7a173aa4dc9be033855beca80ad",
           "Name": "Polyline[]",
           "Description": "Polyline[]",
           "UsingDefaultValue": false,
@@ -658,12 +658,12 @@
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
-      "Id": "9e15030bb3b74fd78955d5142ebdca7a",
+      "Id": "c1783cef14824125baabb42a64706c38",
       "NodeType": "CodeBlockNode",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "65823903e31c4885b663ba0ed997005c",
+          "Id": "a2f6cc6188af4c0b9481e2d5b580708b",
           "Name": "spacing",
           "Description": "Value of expression at line 1",
           "UsingDefaultValue": false,
@@ -672,7 +672,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "dc1e27c348394269a955565ddc2cf723",
+          "Id": "1c21eb6942f847de8f71156449823526",
           "Name": "angle",
           "Description": "Value of expression at line 2",
           "UsingDefaultValue": false,
@@ -681,7 +681,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "783928fce35d4b0c88a36e956ab6e725",
+          "Id": "47e6f966c29846ccbc5b55e987d2c04d",
           "Name": "inset",
           "Description": "Value of expression at line 3",
           "UsingDefaultValue": false,
@@ -698,10 +698,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Layer.ByGeometry@string,var[]..[],string,double,int",
-      "Id": "90de155255f4466caa17816be24e1b23",
+      "Id": "41bfba055f1045b6bd1a6b4da801882c",
       "Inputs": [
         {
-          "Id": "a9f25d9b70544f7c842d1a6a8219b892",
+          "Id": "f83300553c8c4d13aa69066e3b37de50",
           "Name": "name",
           "Description": "string",
           "UsingDefaultValue": false,
@@ -710,7 +710,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "e8e6cecc572e42ebb00f91111ad3a64d",
+          "Id": "8154763d53f244a392b4619d171be89c",
           "Name": "geometry",
           "Description": "var[]..[]",
           "UsingDefaultValue": false,
@@ -719,7 +719,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "5f88bc62e3704bb8a4e0ef65e7c6755c",
+          "Id": "75cc4bec5c3d4b2b96f5bdb7adff1946",
           "Name": "color",
           "Description": "string\nDefault value : \"#000000\"",
           "UsingDefaultValue": true,
@@ -728,7 +728,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "365e0b4bcd8b46558879b7780c32b9da",
+          "Id": "74f2a98e0ede4cad892966a8adb9930e",
           "Name": "strokeWidth",
           "Description": "double\nDefault value : 0.35",
           "UsingDefaultValue": true,
@@ -737,7 +737,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "73e8ec3581fa4ab38841403c36de3b7c",
+          "Id": "769228c38dba4d00a9944b4d5fcd87ef",
           "Name": "penNumber",
           "Description": "int\nDefault value : 1",
           "UsingDefaultValue": true,
@@ -748,7 +748,7 @@
       ],
       "Outputs": [
         {
-          "Id": "00a726eb8da248c5bbb192f1ffc25974",
+          "Id": "dcf2462479e840879f4bd22c7a22cf75",
           "Name": "Layer",
           "Description": "Layer",
           "UsingDefaultValue": false,
@@ -762,12 +762,12 @@
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
-      "Id": "4d680b79e5884e099d9af91fe0b45387",
+      "Id": "cda1510f5d74404f8af69d8b66ce49d3",
       "NodeType": "CodeBlockNode",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "c020fac691a0482d84c500bff5211fde",
+          "Id": "bf0b30278cd04fcba30da4640f86a0d3",
           "Name": "name",
           "Description": "Value of expression at line 1",
           "UsingDefaultValue": false,
@@ -776,7 +776,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "bcd0a9b5100546b38361db953bbe27a3",
+          "Id": "a794e4dfc84a4859baa2e124930546d6",
           "Name": "color",
           "Description": "Value of expression at line 2",
           "UsingDefaultValue": false,
@@ -785,7 +785,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "5504b785fd4a43ffb562937f986db9b1",
+          "Id": "24a962b655db48a6af7b76f9a8a9730d",
           "Name": "width",
           "Description": "Value of expression at line 3",
           "UsingDefaultValue": false,
@@ -794,7 +794,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "f5cf96a7fd5440bdb86fd22eae92a4fc",
+          "Id": "96aa242164844a409d3a15f578f8f5c6",
           "Name": "pen",
           "Description": "Value of expression at line 4",
           "UsingDefaultValue": false,
@@ -811,10 +811,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Layer.ByGeometry@string,var[]..[],string,double,int",
-      "Id": "7325fec4d1f04dfab7267434ae539576",
+      "Id": "3421af95bf004e80b30a3e6c15faf392",
       "Inputs": [
         {
-          "Id": "43e0e70f4f6d48baa711dd793860e331",
+          "Id": "d63c7a806d1244b8ad3086155ae31a37",
           "Name": "name",
           "Description": "string",
           "UsingDefaultValue": false,
@@ -823,7 +823,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "f1605e6f4e6741c49ff3e354a46deb8d",
+          "Id": "5624345781be4e91b20c9e3297aa155f",
           "Name": "geometry",
           "Description": "var[]..[]",
           "UsingDefaultValue": false,
@@ -832,7 +832,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "9f5817f5c1194cf3bf997182dc4c7326",
+          "Id": "d6cb00d4a9824810b02f21cf8c46d1b4",
           "Name": "color",
           "Description": "string\nDefault value : \"#000000\"",
           "UsingDefaultValue": true,
@@ -841,7 +841,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "603763c1d4df48f7b73aa262ea8f1b40",
+          "Id": "833be81ca7284eea8868d4a918c6645b",
           "Name": "strokeWidth",
           "Description": "double\nDefault value : 0.35",
           "UsingDefaultValue": true,
@@ -850,7 +850,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "1d536e5a1aaa458092da766e891ec225",
+          "Id": "a81edc8c78634201a4e60ee2888b973c",
           "Name": "penNumber",
           "Description": "int\nDefault value : 1",
           "UsingDefaultValue": true,
@@ -861,7 +861,7 @@
       ],
       "Outputs": [
         {
-          "Id": "554a3c23e55141cf954afc3d0b8f88af",
+          "Id": "d3f585bef96e464fa3844a08724a5f77",
           "Name": "Layer",
           "Description": "Layer",
           "UsingDefaultValue": false,
@@ -875,12 +875,12 @@
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
-      "Id": "13eef1e3a54d4c9ca1fc8565a5d20cb7",
+      "Id": "e7ac4a4992fc423ca3d274c325ebfed4",
       "NodeType": "CodeBlockNode",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "bf0cfbc56b8e4ee3a245c9a0515bb9ce",
+          "Id": "7758c39cb7404b689651a6b585a4384a",
           "Name": "name",
           "Description": "Value of expression at line 1",
           "UsingDefaultValue": false,
@@ -889,7 +889,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "85cfe6e6cf7a445abf628bea3757cd18",
+          "Id": "0969092382e047ea8d34a0cdbd50a7ea",
           "Name": "color",
           "Description": "Value of expression at line 2",
           "UsingDefaultValue": false,
@@ -898,7 +898,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "405d4f2f515644b8bead625585224edd",
+          "Id": "56f6693694cf43cd90e8ee08216448e7",
           "Name": "width",
           "Description": "Value of expression at line 3",
           "UsingDefaultValue": false,
@@ -907,7 +907,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "52cc4c6953a24f0c8eb2b4e7e7bb83f2",
+          "Id": "59f465d5a3c74df2a3f033096297013d",
           "Name": "pen",
           "Description": "Value of expression at line 4",
           "UsingDefaultValue": false,
@@ -924,10 +924,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Layer.ByGeometry@string,var[]..[],string,double,int",
-      "Id": "079d3ed80a6c4d64b0eb5a486958ee30",
+      "Id": "b7be325cc88141c0af0ad7dbfcc5b019",
       "Inputs": [
         {
-          "Id": "be5c81fe32f14d5880da9e24e0d134f7",
+          "Id": "fc7de8a8020348fd83b6d88b740c19c2",
           "Name": "name",
           "Description": "string",
           "UsingDefaultValue": false,
@@ -936,7 +936,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "bf0dd90a85f446b589487cd988c90db2",
+          "Id": "d99586949dab4f479baa8d8387a40c87",
           "Name": "geometry",
           "Description": "var[]..[]",
           "UsingDefaultValue": false,
@@ -945,7 +945,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "b58450cf464e42f6a89bf178d68fb5cc",
+          "Id": "1edecf0ca60b4c51b0c10aff78d7d373",
           "Name": "color",
           "Description": "string\nDefault value : \"#000000\"",
           "UsingDefaultValue": true,
@@ -954,7 +954,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "23401c4b055b48eb8e2080f214fd4cf3",
+          "Id": "91303863deac41b78ff0987fa457f2cd",
           "Name": "strokeWidth",
           "Description": "double\nDefault value : 0.35",
           "UsingDefaultValue": true,
@@ -963,7 +963,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "e3f5f58a756f48cc995b953d430ac1ea",
+          "Id": "f6d904e761864d5187ced3e3f3822bf0",
           "Name": "penNumber",
           "Description": "int\nDefault value : 1",
           "UsingDefaultValue": true,
@@ -974,7 +974,7 @@
       ],
       "Outputs": [
         {
-          "Id": "098d48ce37594b9fb268ca5429a8361c",
+          "Id": "b48457e06c2d48cfac8423e830a2c6a9",
           "Name": "Layer",
           "Description": "Layer",
           "UsingDefaultValue": false,
@@ -988,12 +988,12 @@
     },
     {
       "ConcreteType": "Dynamo.Graph.Nodes.CodeBlockNodeModel, DynamoCore",
-      "Id": "0ed7ceaf303d408e8f0be4e054e631bf",
+      "Id": "d4640dabf8834bfcb7a80c20c3983da3",
       "NodeType": "CodeBlockNode",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "4ee59f8285f14c5a9df7d756572b9780",
+          "Id": "b83978d73a2e4ed6b8b6f9f09f5f44db",
           "Name": "name",
           "Description": "Value of expression at line 1",
           "UsingDefaultValue": false,
@@ -1002,7 +1002,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "5c0b8a4aace844e0bf787abdfe48f2b9",
+          "Id": "b3c549752f664ac3a0374ffd0324e5f0",
           "Name": "color",
           "Description": "Value of expression at line 2",
           "UsingDefaultValue": false,
@@ -1011,7 +1011,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "5e086b534ca04057b9a2d254a66d78e2",
+          "Id": "4e524a7dc3fb46f3afb1615e179d93bc",
           "Name": "width",
           "Description": "Value of expression at line 3",
           "UsingDefaultValue": false,
@@ -1020,7 +1020,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "2b2e21c217a948d391a41070d28e6076",
+          "Id": "b3b368d76fb6469b9e0a3fb633b5c2b6",
           "Name": "pen",
           "Description": "Value of expression at line 4",
           "UsingDefaultValue": false,
@@ -1036,11 +1036,11 @@
     {
       "ConcreteType": "CoreNodeModels.CreateList, CoreNodeModels",
       "VariableInputPorts": true,
-      "Id": "215a6d49938941a785d63ad9be421c3f",
+      "Id": "bd0e2f85ad5b450f8b110b960b7f5438",
       "NodeType": "ExtensionNode",
       "Inputs": [
         {
-          "Id": "cb4e7e5574c940e1b814e64dc77b0487",
+          "Id": "d6409f0d946847a5b232c08fab36799a",
           "Name": "item0",
           "Description": "Item Index #0",
           "UsingDefaultValue": false,
@@ -1049,7 +1049,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "6c62f3e8bb9147ec8fdf2689994e814b",
+          "Id": "b0fa2d734e72464d988d3e716d7cbad0",
           "Name": "item1",
           "Description": "Item Index #1",
           "UsingDefaultValue": false,
@@ -1058,7 +1058,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "0d476f851b4e405a9afb3a26d6a512b9",
+          "Id": "d13dc35b1db64a5c9cec859a26993ea7",
           "Name": "item2",
           "Description": "Item Index #2",
           "UsingDefaultValue": false,
@@ -1069,7 +1069,7 @@
       ],
       "Outputs": [
         {
-          "Id": "cb9e8ce0ea884cdb88b22fb6e34bfdb5",
+          "Id": "f4916b9f5d8c49159e7db26a1bac154c",
           "Name": "list",
           "Description": "A list (type: var[]..[])",
           "UsingDefaultValue": false,
@@ -1085,10 +1085,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Drawing.ByLayers@Plotter.Layer[],double,double,string",
-      "Id": "97b97069cf6547cb90324685ce6550a6",
+      "Id": "e8838a4bb2a34408aedb15f0aad403d7",
       "Inputs": [
         {
-          "Id": "d47dedb6991f4a9c84dcee96b06f1369",
+          "Id": "4d722390fb2445dcbbeaef78b287374c",
           "Name": "layers",
           "Description": "Layer[]",
           "UsingDefaultValue": false,
@@ -1097,7 +1097,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "dbce56a531b24e24bb530dc92ec6e21c",
+          "Id": "eb160055c61f45d4a27c3be77df39d16",
           "Name": "width",
           "Description": "double\nDefault value : 297",
           "UsingDefaultValue": true,
@@ -1106,7 +1106,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "2e9c9619c2a045738e0a24c27bb6d326",
+          "Id": "55ffe7de32854dad8c8c7d530c0c0433",
           "Name": "height",
           "Description": "double\nDefault value : 210",
           "UsingDefaultValue": true,
@@ -1115,7 +1115,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "98fe9917b5ca40c78137322c48021da7",
+          "Id": "72c21a3475dd4fbb817c16724960c613",
           "Name": "units",
           "Description": "string\nDefault value : \"mm\"",
           "UsingDefaultValue": true,
@@ -1126,7 +1126,7 @@
       ],
       "Outputs": [
         {
-          "Id": "08f78da9230d4ed6864822c2c991052b",
+          "Id": "c07eec8ea3b84508b60baca9c60feebf",
           "Name": "Drawing",
           "Description": "Drawing",
           "UsingDefaultValue": false,
@@ -1142,10 +1142,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Drawing.Optimize@double",
-      "Id": "a265b91556c541a6bf1d5060ba9d2a66",
+      "Id": "eb929d3fb1b649a6a66faf7fa531abbf",
       "Inputs": [
         {
-          "Id": "7f0336e7d00e4d159b75db186a38fcd5",
+          "Id": "2483a4492d9f4ce49fb73ae4e7ac5985",
           "Name": "drawing",
           "Description": "Drawing",
           "UsingDefaultValue": false,
@@ -1154,7 +1154,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "51ac2a36e5a042348bca11a5030570cd",
+          "Id": "f262b155e03f42fb970f6d5f71c5e087",
           "Name": "joinTolerance",
           "Description": "double\nDefault value : 0.01",
           "UsingDefaultValue": true,
@@ -1165,7 +1165,7 @@
       ],
       "Outputs": [
         {
-          "Id": "8f15867a61d04935867886719e88ba66",
+          "Id": "0f50052d41f74489b17adfb354b1de19",
           "Name": "Drawing",
           "Description": "Drawing",
           "UsingDefaultValue": false,
@@ -1181,11 +1181,11 @@
       "ConcreteType": "CoreNodeModels.Input.StringInput, CoreNodeModels",
       "NodeType": "StringInputNode",
       "InputValue": "C:\\Temp\\PlotterNodes_eight.svg",
-      "Id": "0d85fa04e3fe451fbce979954048fb70",
+      "Id": "22a4218807cf4b0fb87d01872a3249a1",
       "Inputs": [],
       "Outputs": [
         {
-          "Id": "e5ac46bd8baf4aa7b9710dd8b6b4d04d",
+          "Id": "b45b2bd0563a459d8173644855515a44",
           "Name": "",
           "Description": "String",
           "UsingDefaultValue": false,
@@ -1201,10 +1201,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Drawing.ExportSvg@string,int,bool",
-      "Id": "3c506ed6d66b40b3a431efe50cd162d7",
+      "Id": "9497e45aeee34701aa78bcd247722d87",
       "Inputs": [
         {
-          "Id": "724f2213b14f4d96ad8c54336e2a1d13",
+          "Id": "b25678342c994f3a8919ccc1772ed182",
           "Name": "drawing",
           "Description": "Drawing",
           "UsingDefaultValue": false,
@@ -1213,7 +1213,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "620664abbb904906819d8da5894073d4",
+          "Id": "b9d1bf4b2e9e48f1b9b11199aa5d8aaf",
           "Name": "filePath",
           "Description": "string",
           "UsingDefaultValue": false,
@@ -1222,7 +1222,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "fd6bf867be4f41318d3a03cb71d702f0",
+          "Id": "e342e5fcf5d641f09f5415db5c79b92a",
           "Name": "decimals",
           "Description": "int\nDefault value : 3",
           "UsingDefaultValue": true,
@@ -1231,7 +1231,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "71016712f4b5428e929414fa4d614355",
+          "Id": "9444e87dddf44ea89e189fc591e6f15d",
           "Name": "includePageOutline",
           "Description": "bool\nDefault value : false",
           "UsingDefaultValue": true,
@@ -1242,7 +1242,7 @@
       ],
       "Outputs": [
         {
-          "Id": "1ef90a79a69244f981f734406d988239",
+          "Id": "7694f93ab5fb462fa155c755f20a6b0e",
           "Name": "string",
           "Description": "string",
           "UsingDefaultValue": false,
@@ -1258,10 +1258,10 @@
       "ConcreteType": "Dynamo.Graph.Nodes.ZeroTouch.DSFunction, DynamoCore",
       "NodeType": "FunctionNode",
       "FunctionSignature": "Plotter.Drawing.Statistics",
-      "Id": "4a2e967ecd1249a6954572c41de1ca2c",
+      "Id": "9783c7e987d94975b59af38464995c42",
       "Inputs": [
         {
-          "Id": "bfc84c9f9688421ba0599d36161c3878",
+          "Id": "c5da529af85444eb8ba21c6539c3afb0",
           "Name": "drawing",
           "Description": "Drawing",
           "UsingDefaultValue": false,
@@ -1272,7 +1272,7 @@
       ],
       "Outputs": [
         {
-          "Id": "c3c8681b24774278bdc8815082eb4cd0",
+          "Id": "a1689cba6c61430bbc4eeb89e53356a8",
           "Name": "layerCount",
           "Description": "var",
           "UsingDefaultValue": false,
@@ -1281,7 +1281,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "89f06180012946a2b7a61fb366701e27",
+          "Id": "4c3c6033910e49e29956ba8546d708c6",
           "Name": "pathCount",
           "Description": "var",
           "UsingDefaultValue": false,
@@ -1290,7 +1290,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "3721188541e5467a9564788cc6929fc5",
+          "Id": "f6bea34acb5c4bfa8ae7ee9549872c04",
           "Name": "drawLength",
           "Description": "var",
           "UsingDefaultValue": false,
@@ -1299,7 +1299,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "81ff6f38be2a4821bd3f67dfa33e7d06",
+          "Id": "b79b2ae284fe43f09b574d6cc7e981ee",
           "Name": "travelLength",
           "Description": "var",
           "UsingDefaultValue": false,
@@ -1308,7 +1308,7 @@
           "KeepListStructure": false
         },
         {
-          "Id": "4b974ab093d4471dae8759f3a8012b99",
+          "Id": "6208842df7464bf1a66bb87d04c3ee13",
           "Name": "outsidePage",
           "Description": "var",
           "UsingDefaultValue": false,
@@ -1324,11 +1324,11 @@
       "ConcreteType": "CoreNodeModels.Watch, CoreNodeModels",
       "WatchWidth": 200.0,
       "WatchHeight": 200.0,
-      "Id": "25b7f292bc5345f2a3a5740decc030b2",
+      "Id": "e9ba44b3622044f2a44376dc0ab0a6a6",
       "NodeType": "ExtensionNode",
       "Inputs": [
         {
-          "Id": "d745ee9eeb26417191d96afd51d38256",
+          "Id": "dbc6e20999264812bad52b35efefafb6",
           "Name": "",
           "Description": "Node to show output from",
           "UsingDefaultValue": false,
@@ -1339,7 +1339,7 @@
       ],
       "Outputs": [
         {
-          "Id": "91b2fe210fb84bf38b1df93a8580403d",
+          "Id": "185905eaa8fc4c489e1aa38ca848307f",
           "Name": "",
           "Description": "Node output",
           "UsingDefaultValue": false,
@@ -1354,219 +1354,219 @@
   ],
   "Connectors": [
     {
-      "Start": "914491f21ce44591a0fb2fbea98af505",
-      "End": "6e991351be3d4fc587c9ccbe1de03c94",
-      "Id": "ba39dc47899441a39d1eccd234e24f6e"
+      "Start": "12ae72dce20f46969b0d7deb1372b28c",
+      "End": "cffa0916d83a4274bd3e1ddae006b7a2",
+      "Id": "c122b34cd42e47b78fae4b084aae7ef4"
     },
     {
-      "Start": "a77ffadaa0f341bc9435680ed82da6c0",
-      "End": "4755914b0cc6454983c74bad209e453a",
-      "Id": "f642459ab17947adb07eda169e4097d9"
+      "Start": "9934740b2210447184930923fddefa20",
+      "End": "42c4ed5a638347bf8802c97a8184172b",
+      "Id": "0f40e132f85547f1a040bca757b1faf3"
     },
     {
-      "Start": "7c1fb7c3f6624e29bf26750091cd38c0",
-      "End": "3c038f875efe4376bfbcdba107ca26fc",
-      "Id": "d636257efac84ddcb7da562fcc664f9d"
+      "Start": "7e3c320f6f9d456593890db5113df1cc",
+      "End": "93c5215e6df44a649614564ef91736dc",
+      "Id": "221b47a05a1547f783f15a3af49ee968"
     },
     {
-      "Start": "290f3a0add1441fd90e21ecf5626ac93",
-      "End": "bbe4ad073fe548898008a2231dcf20b8",
-      "Id": "188324012b2944ce8b6de829447903d2"
+      "Start": "a360d3e43484448d8bbbb72894743857",
+      "End": "f5134da886044e71971763d8c74b8327",
+      "Id": "818670a304b74bcd910a4f2715bce9f6"
     },
     {
-      "Start": "d0db1c4f750847a28c740533e94fd934",
-      "End": "b2a18f82744544b49eabd7e4b0a182f3",
-      "Id": "95df78f7c26242d4bc6c9959d9c3b0f0"
+      "Start": "de3ec09a774741e897f410f768eb1770",
+      "End": "3985fc94214b4db38d6095d014f08b62",
+      "Id": "66dcc89f98d14a3e99a116aa65da8a90"
     },
     {
-      "Start": "fb4f66aede0f4f57b424e9719792ed85",
-      "End": "c5c87883d33a433991310fa903d1726b",
-      "Id": "8b73099463c4409cbdbcb4fd0f47d9bb"
+      "Start": "3a8dbb17dc63412eb9757d06bba6a2cc",
+      "End": "9bf2ad57abda402bab98f8262c942c17",
+      "Id": "f50d279864c84743af16c5ba679b00f3"
     },
     {
-      "Start": "197c2fc0698f457da91f234c6197c1bd",
-      "End": "0f91c47fe30e4e6b9719d8524d39389a",
-      "Id": "47780d94f59445e396e4f41b81db49dc"
+      "Start": "b470c284a22c46f78183b4983e898f3f",
+      "End": "df40fb3554bf47d3ae4e7ee76a4cb7a4",
+      "Id": "0262d4ee7681497aa0e108b72665544a"
     },
     {
-      "Start": "d62f55aadcb74af3bf0d00b0bd058017",
-      "End": "785c5d63911b4b339f2f81475810f9f7",
-      "Id": "c9342ff6db924e7c9b8adfdb58e086ac"
+      "Start": "f9e884355721448d900560e93e1f1d76",
+      "End": "ac1a1d330bc84a0484b1d50da821ee12",
+      "Id": "b384a4e8eeb74097ba0dd37ff1e66692"
     },
     {
-      "Start": "77221a6662b44b19b27bc2194f4fea09",
-      "End": "e66a26435a104771a301768f7809f697",
-      "Id": "5917c08f52a547939e0c5f61373cb53c"
+      "Start": "d2f0520fcaae48d099d3ca962303c0d9",
+      "End": "5e208dea26484cc4ae888cdd9f7d5826",
+      "Id": "e65debf000c74dfea3db26ef1ef04373"
     },
     {
-      "Start": "235c9f8eb62f433d9c6dabf5c77f55ec",
-      "End": "07b6522cb2294d17a68759116404518e",
-      "Id": "a556f05a51f1423e9bf9dada5effe51d"
+      "Start": "819986224de9480d8c8865d7e9063d12",
+      "End": "87f39dcd4e164dce90469ef7e599f03b",
+      "Id": "512b9aede69648ef8e4816e1567d8e20"
     },
     {
-      "Start": "e66ae0f3b9ae4b48abf47a755aff07a3",
-      "End": "616bbfbe7d594f189b2140f9c52267f8",
-      "Id": "70367fb845814e25a5a36d6d567dc425"
+      "Start": "1c9d114adcb44a829faf6b559dbce61d",
+      "End": "8125db897d624186a65723097d8ec60c",
+      "Id": "fc21c736760e4174b0d93e67854d646f"
     },
     {
-      "Start": "61ba09283b4e47469ce6568bda3f9420",
-      "End": "e56d6dbfc72346a4b68e3c480809a90e",
-      "Id": "1ab8d6732b6c443bbcdc3c10155e6811"
+      "Start": "0183d893649540fe87bdfead37564e1f",
+      "End": "649da81ab4134e8991e38813bfac6723",
+      "Id": "e68e3590efd8498096236052b57d0d8b"
     },
     {
-      "Start": "ab87179729754448b53270c659cf17a4",
-      "End": "f878c5fce9204099b0f26a124024f1d2",
-      "Id": "0faca522b6814087936ef3f47617b4f1"
+      "Start": "6a5937afe0a2477eaf0ee6cc1a0b5c24",
+      "End": "b16b808ba2414cb7a5e1804048314630",
+      "Id": "8872a0780748490097cf0d36eec8e0c7"
     },
     {
-      "Start": "2b4b8a1881474fbc9e205ccbefd6d37d",
-      "End": "9edb65f8bd4b44089c60ac1070cb9c30",
-      "Id": "e5f32f2ec32a4400a63ab5df29e60e74"
+      "Start": "488b2ee20b5c4e54a8d9ff21e41955c8",
+      "End": "58199337951e42ceaa22c8351525eee8",
+      "Id": "3c7815df26084b8aa1230c232d205d47"
     },
     {
-      "Start": "197c2fc0698f457da91f234c6197c1bd",
-      "End": "19df4a0cfe0a4217afa641953ec00707",
-      "Id": "0d615683cf644b58b2b46b0c8090afa4"
+      "Start": "b470c284a22c46f78183b4983e898f3f",
+      "End": "feaf27e5606a4aa6b3e7a4d30969e290",
+      "Id": "22be8bdca4a449cb9dd98f882a1970a0"
     },
     {
-      "Start": "197c2fc0698f457da91f234c6197c1bd",
-      "End": "0101c2d330e94d9da1859a5a3f3544cf",
-      "Id": "ac1aa3ed7917402d98fde67670bdc3fc"
+      "Start": "b470c284a22c46f78183b4983e898f3f",
+      "End": "ba41e323013e486e90db094603abbd1c",
+      "Id": "04ff08f8bfc645baa4f0f74eb62af416"
     },
     {
-      "Start": "65823903e31c4885b663ba0ed997005c",
-      "End": "de3253942b9f4c9193ef936fdd0b4d10",
-      "Id": "c0a686e0f4074b9d87556b56f95fc86c"
+      "Start": "a2f6cc6188af4c0b9481e2d5b580708b",
+      "End": "d57f080ff04745b4b2c663998f6bd9b0",
+      "Id": "110e3e18486445f48711e3b365b40549"
     },
     {
-      "Start": "dc1e27c348394269a955565ddc2cf723",
-      "End": "62e9784a65e1487ebd75ba3c3578a0da",
-      "Id": "e6af4a5a0df84fdbb46afa1cc471bb2b"
+      "Start": "1c21eb6942f847de8f71156449823526",
+      "End": "216f11807f9a4aa1a24a3261acb9e278",
+      "Id": "00031fdcad5848acb4d60b7128176a57"
     },
     {
-      "Start": "783928fce35d4b0c88a36e956ab6e725",
-      "End": "7e042532c08444fe8581449e90251d25",
-      "Id": "d4f918eaeef547b8b581f09add5a52a6"
+      "Start": "47e6f966c29846ccbc5b55e987d2c04d",
+      "End": "db4261f11a10434ebaa21c181d31f645",
+      "Id": "22df9b43738845d9acc9783cce1e0eb6"
     },
     {
-      "Start": "c020fac691a0482d84c500bff5211fde",
-      "End": "a9f25d9b70544f7c842d1a6a8219b892",
-      "Id": "5812cca3ff34492c8ec0312498b0cb61"
+      "Start": "bf0b30278cd04fcba30da4640f86a0d3",
+      "End": "f83300553c8c4d13aa69066e3b37de50",
+      "Id": "448662e1c5fc48e6bbd57f8deac55aad"
     },
     {
-      "Start": "bcd0a9b5100546b38361db953bbe27a3",
-      "End": "5f88bc62e3704bb8a4e0ef65e7c6755c",
-      "Id": "72b66d12c58e421cb41582cd627020a9"
+      "Start": "a794e4dfc84a4859baa2e124930546d6",
+      "End": "75cc4bec5c3d4b2b96f5bdb7adff1946",
+      "Id": "45753937df6b466595732e854c58726f"
     },
     {
-      "Start": "5504b785fd4a43ffb562937f986db9b1",
-      "End": "365e0b4bcd8b46558879b7780c32b9da",
-      "Id": "e55612c4c49f4c9088c12142fa9efaeb"
+      "Start": "24a962b655db48a6af7b76f9a8a9730d",
+      "End": "74f2a98e0ede4cad892966a8adb9930e",
+      "Id": "8ba1efbbf3be4d5a81250107bc4f6a6d"
     },
     {
-      "Start": "f5cf96a7fd5440bdb86fd22eae92a4fc",
-      "End": "73e8ec3581fa4ab38841403c36de3b7c",
-      "Id": "156d60dfe38943a9a710d235ce7e2cd9"
+      "Start": "96aa242164844a409d3a15f578f8f5c6",
+      "End": "769228c38dba4d00a9944b4d5fcd87ef",
+      "Id": "176c67024faa40db913759ba7804ca4f"
     },
     {
-      "Start": "bf0cfbc56b8e4ee3a245c9a0515bb9ce",
-      "End": "43e0e70f4f6d48baa711dd793860e331",
-      "Id": "e328164dd2d748a280c7fe7dfe6eceea"
+      "Start": "7758c39cb7404b689651a6b585a4384a",
+      "End": "d63c7a806d1244b8ad3086155ae31a37",
+      "Id": "81016ef313bb4d808e1a90d41c3d3665"
     },
     {
-      "Start": "85cfe6e6cf7a445abf628bea3757cd18",
-      "End": "9f5817f5c1194cf3bf997182dc4c7326",
-      "Id": "4d9a3ccc691f48ff804da20ca5d1dffd"
+      "Start": "0969092382e047ea8d34a0cdbd50a7ea",
+      "End": "d6cb00d4a9824810b02f21cf8c46d1b4",
+      "Id": "bd08b5ff8cbb4bd79dd57b9970163b4c"
     },
     {
-      "Start": "405d4f2f515644b8bead625585224edd",
-      "End": "603763c1d4df48f7b73aa262ea8f1b40",
-      "Id": "1e984c7d15f346a59ab0328fca2f244b"
+      "Start": "56f6693694cf43cd90e8ee08216448e7",
+      "End": "833be81ca7284eea8868d4a918c6645b",
+      "Id": "5ad74eb087f14fbe952aa045ae8df036"
     },
     {
-      "Start": "52cc4c6953a24f0c8eb2b4e7e7bb83f2",
-      "End": "1d536e5a1aaa458092da766e891ec225",
-      "Id": "57799b362b4c4144a9873f723f979267"
+      "Start": "59f465d5a3c74df2a3f033096297013d",
+      "End": "a81edc8c78634201a4e60ee2888b973c",
+      "Id": "dcfc8a4a9d214b3d9f01a2dd97e69acd"
     },
     {
-      "Start": "4ee59f8285f14c5a9df7d756572b9780",
-      "End": "be5c81fe32f14d5880da9e24e0d134f7",
-      "Id": "6e0ec32293c04cc3b2f3f23fcd6f7a74"
+      "Start": "b83978d73a2e4ed6b8b6f9f09f5f44db",
+      "End": "fc7de8a8020348fd83b6d88b740c19c2",
+      "Id": "cb67257da41647bc94e461c36fd6aed2"
     },
     {
-      "Start": "5c0b8a4aace844e0bf787abdfe48f2b9",
-      "End": "b58450cf464e42f6a89bf178d68fb5cc",
-      "Id": "9d949161ff35446cb8db643de6f64aa9"
+      "Start": "b3c549752f664ac3a0374ffd0324e5f0",
+      "End": "1edecf0ca60b4c51b0c10aff78d7d373",
+      "Id": "fbd6be8d4a3341a7aa57aeb39627b3e1"
     },
     {
-      "Start": "5e086b534ca04057b9a2d254a66d78e2",
-      "End": "23401c4b055b48eb8e2080f214fd4cf3",
-      "Id": "e6f3bf5f37b34236961b56670294bd7d"
+      "Start": "4e524a7dc3fb46f3afb1615e179d93bc",
+      "End": "91303863deac41b78ff0987fa457f2cd",
+      "Id": "a6a99eba7f7a452da2d291d6ef34bc14"
     },
     {
-      "Start": "2b2e21c217a948d391a41070d28e6076",
-      "End": "e3f5f58a756f48cc995b953d430ac1ea",
-      "Id": "60192122026042ffb9f75a5753f3b814"
+      "Start": "b3b368d76fb6469b9e0a3fb633b5c2b6",
+      "End": "f6d904e761864d5187ced3e3f3822bf0",
+      "Id": "171806e2317d4165a077e17f9420aa04"
     },
     {
-      "Start": "0b9f6e8685634166a102a12c103c1118",
-      "End": "e8e6cecc572e42ebb00f91111ad3a64d",
-      "Id": "a9dd1b4a543e4e768e11a0718561f163"
+      "Start": "f78f213562b541d98cf88b1a906da765",
+      "End": "8154763d53f244a392b4619d171be89c",
+      "Id": "aea87c35eee14092a1c2af0b9e64bae9"
     },
     {
-      "Start": "bd36668b73a844418f760fb33e4a61bd",
-      "End": "f1605e6f4e6741c49ff3e354a46deb8d",
-      "Id": "20b8753ed16f45d9be95f0abaf24da6d"
+      "Start": "2756a7a173aa4dc9be033855beca80ad",
+      "End": "5624345781be4e91b20c9e3297aa155f",
+      "Id": "acd3e0ca26b742f2be4b16d383a86a0f"
     },
     {
-      "Start": "7d03e8c314b5484bbb23b768bc1feca2",
-      "End": "bf0dd90a85f446b589487cd988c90db2",
-      "Id": "da8168338a4249e5b2db62248cb063c3"
+      "Start": "2a4fe6c401254022ab9607fa8c045be9",
+      "End": "d99586949dab4f479baa8d8387a40c87",
+      "Id": "40218579a63a407b830af73dd6a16850"
     },
     {
-      "Start": "00a726eb8da248c5bbb192f1ffc25974",
-      "End": "cb4e7e5574c940e1b814e64dc77b0487",
-      "Id": "b9ca2285c55346109fc9d28d0c122360"
+      "Start": "dcf2462479e840879f4bd22c7a22cf75",
+      "End": "d6409f0d946847a5b232c08fab36799a",
+      "Id": "ce054a8f476843e18b2dac7d2e6d6e5a"
     },
     {
-      "Start": "554a3c23e55141cf954afc3d0b8f88af",
-      "End": "6c62f3e8bb9147ec8fdf2689994e814b",
-      "Id": "2047c929cce64316a28a356a3fce7364"
+      "Start": "d3f585bef96e464fa3844a08724a5f77",
+      "End": "b0fa2d734e72464d988d3e716d7cbad0",
+      "Id": "89f1e15d18aa4e03bf929f3ba48ef2d4"
     },
     {
-      "Start": "098d48ce37594b9fb268ca5429a8361c",
-      "End": "0d476f851b4e405a9afb3a26d6a512b9",
-      "Id": "5b1a2849f06a45e0acb7df2df65963a2"
+      "Start": "b48457e06c2d48cfac8423e830a2c6a9",
+      "End": "d13dc35b1db64a5c9cec859a26993ea7",
+      "Id": "833a4685995441f1a2a6d7ce386983d1"
     },
     {
-      "Start": "cb9e8ce0ea884cdb88b22fb6e34bfdb5",
-      "End": "d47dedb6991f4a9c84dcee96b06f1369",
-      "Id": "2900f18ebbe544fdaa6d49414cc44129"
+      "Start": "f4916b9f5d8c49159e7db26a1bac154c",
+      "End": "4d722390fb2445dcbbeaef78b287374c",
+      "Id": "80855f5143ef47f088b0b2bd8f4b899f"
     },
     {
-      "Start": "08f78da9230d4ed6864822c2c991052b",
-      "End": "7f0336e7d00e4d159b75db186a38fcd5",
-      "Id": "6ee10acfe53f4281800264175bb95d9f"
+      "Start": "c07eec8ea3b84508b60baca9c60feebf",
+      "End": "2483a4492d9f4ce49fb73ae4e7ac5985",
+      "Id": "f2cb657255944a38bbe6e5e888e2bc26"
     },
     {
-      "Start": "8f15867a61d04935867886719e88ba66",
-      "End": "724f2213b14f4d96ad8c54336e2a1d13",
-      "Id": "bce502e70fad40fda4d45f1f1bd209fe"
+      "Start": "0f50052d41f74489b17adfb354b1de19",
+      "End": "b25678342c994f3a8919ccc1772ed182",
+      "Id": "085f0900350e4599b22ec6cddca2d0be"
     },
     {
-      "Start": "e5ac46bd8baf4aa7b9710dd8b6b4d04d",
-      "End": "620664abbb904906819d8da5894073d4",
-      "Id": "e5d77c299f5d4e91a35315e9ade111f5"
+      "Start": "b45b2bd0563a459d8173644855515a44",
+      "End": "b9d1bf4b2e9e48f1b9b11199aa5d8aaf",
+      "Id": "52104313626b4639bdc88f67cb2b12ea"
     },
     {
-      "Start": "8f15867a61d04935867886719e88ba66",
-      "End": "bfc84c9f9688421ba0599d36161c3878",
-      "Id": "f8ef4c7c9cea4e23a87f472793653eb4"
+      "Start": "0f50052d41f74489b17adfb354b1de19",
+      "End": "c5da529af85444eb8ba21c6539c3afb0",
+      "Id": "54f3f485bf114fd5b15db8dcf44a82c4"
     },
     {
-      "Start": "3721188541e5467a9564788cc6929fc5",
-      "End": "d745ee9eeb26417191d96afd51d38256",
-      "Id": "5e41776189ab4ab2af5b665982747f6e"
+      "Start": "f6bea34acb5c4bfa8ae7ee9549872c04",
+      "End": "dbc6e20999264812bad52b35efefafb6",
+      "Id": "4b0d816466e54cf8b6fac813025aa09c"
     }
   ],
   "Dependencies": [],
@@ -1576,22 +1576,22 @@
       "Version": "0.1.0",
       "ReferenceType": "Package",
       "Nodes": [
-        "db719b8a11e743769207c7d16168505b",
-        "526938029f964c55b0325c3ae3b617b6",
-        "8e23ea8ce60a4980b4ba7c3acbf77928",
-        "11d8c4ba91074632bd1a4721bd2c2647",
-        "920a4c4f37964c058f377b80acce5d84",
-        "ceb46c87cb0c43f18542d8f3d355accd",
-        "b0e73513a7574311bc7f3f1e80d16776",
-        "77b9345c6999496bbf397939191af6bc",
-        "583f4e8992e54ded87fbadf1b8074a5e",
-        "90de155255f4466caa17816be24e1b23",
-        "7325fec4d1f04dfab7267434ae539576",
-        "079d3ed80a6c4d64b0eb5a486958ee30",
-        "97b97069cf6547cb90324685ce6550a6",
-        "a265b91556c541a6bf1d5060ba9d2a66",
-        "3c506ed6d66b40b3a431efe50cd162d7",
-        "4a2e967ecd1249a6954572c41de1ca2c"
+        "5eb3e2b745ea4d6fa10571ad3d8a9355",
+        "e3fcf69a146d46d7a1f6b0aabd985c69",
+        "55a37ff34df049fdb5b449fd3fb36cfc",
+        "2f5a854811d644c595771f2d5802c501",
+        "1e0d991cfa96425981ddef119164e76a",
+        "25b09227760c4e8284868171f476ffbe",
+        "c1f22351ea51451f8982171b24eb13b6",
+        "8b61059ec69241bd857ddac3b7245869",
+        "4b6d5163e51c4a88a39ec0dc000d9623",
+        "41bfba055f1045b6bd1a6b4da801882c",
+        "3421af95bf004e80b30a3e6c15faf392",
+        "b7be325cc88141c0af0ad7dbfcc5b019",
+        "e8838a4bb2a34408aedb15f0aad403d7",
+        "eb929d3fb1b649a6a66faf7fa531abbf",
+        "9497e45aeee34701aa78bcd247722d87",
+        "9783c7e987d94975b59af38464995c42"
       ]
     }
   ],
@@ -1632,7 +1632,7 @@
       {
         "ShowGeometry": true,
         "Name": "Code Block",
-        "Id": "cc322c9f835b48a5a18cc665e29020d8",
+        "Id": "116d29ce0d5a44228d5ceaff0b6246c7",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1642,7 +1642,7 @@
       {
         "ShowGeometry": true,
         "Name": "Shape.ByCurves",
-        "Id": "db719b8a11e743769207c7d16168505b",
+        "Id": "5eb3e2b745ea4d6fa10571ad3d8a9355",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1652,7 +1652,7 @@
       {
         "ShowGeometry": true,
         "Name": "Shape.ByCurves",
-        "Id": "526938029f964c55b0325c3ae3b617b6",
+        "Id": "e3fcf69a146d46d7a1f6b0aabd985c69",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1662,7 +1662,7 @@
       {
         "ShowGeometry": true,
         "Name": "Shape.Union",
-        "Id": "8e23ea8ce60a4980b4ba7c3acbf77928",
+        "Id": "55a37ff34df049fdb5b449fd3fb36cfc",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1672,7 +1672,7 @@
       {
         "ShowGeometry": true,
         "Name": "List Create",
-        "Id": "e0963d605b0f40ccbb8e6885c1bc69cc",
+        "Id": "bbe9239efa5041e3b0333c640714473b",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1682,7 +1682,7 @@
       {
         "ShowGeometry": true,
         "Name": "Shape.Combine",
-        "Id": "11d8c4ba91074632bd1a4721bd2c2647",
+        "Id": "2f5a854811d644c595771f2d5802c501",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1692,7 +1692,7 @@
       {
         "ShowGeometry": true,
         "Name": "Code Block",
-        "Id": "3a4c32ddf0b847e5b899c5135c5daa6f",
+        "Id": "4ffb055eff764da0b0014ae6fa0e93fa",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1702,7 +1702,7 @@
       {
         "ShowGeometry": true,
         "Name": "Ring spacing",
-        "Id": "54efc5141f0e4ee9828b25d60df7834f",
+        "Id": "e4d48eb86ffd4dff8bbd57a8005743a5",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1712,7 +1712,7 @@
       {
         "ShowGeometry": true,
         "Name": "Shape.Rings",
-        "Id": "920a4c4f37964c058f377b80acce5d84",
+        "Id": "1e0d991cfa96425981ddef119164e76a",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1722,7 +1722,7 @@
       {
         "ShowGeometry": true,
         "Name": "Page.Region",
-        "Id": "ceb46c87cb0c43f18542d8f3d355accd",
+        "Id": "25b09227760c4e8284868171f476ffbe",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1732,7 +1732,7 @@
       {
         "ShowGeometry": true,
         "Name": "Code Block",
-        "Id": "170c581c94b043e7a64d477e353ee0ae",
+        "Id": "442db600829a4ab4894921a955eaef4d",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1742,7 +1742,7 @@
       {
         "ShowGeometry": true,
         "Name": "Shape.Clip",
-        "Id": "b0e73513a7574311bc7f3f1e80d16776",
+        "Id": "c1f22351ea51451f8982171b24eb13b6",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1752,7 +1752,7 @@
       {
         "ShowGeometry": true,
         "Name": "Code Block",
-        "Id": "ca6d395f28534fc292b8c782854321b1",
+        "Id": "ee39a6f52c544a41ad7130cd63ed0877",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1762,7 +1762,7 @@
       {
         "ShowGeometry": true,
         "Name": "Shape.Wobble",
-        "Id": "77b9345c6999496bbf397939191af6bc",
+        "Id": "8b61059ec69241bd857ddac3b7245869",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1772,7 +1772,7 @@
       {
         "ShowGeometry": true,
         "Name": "Shape.Hatch",
-        "Id": "583f4e8992e54ded87fbadf1b8074a5e",
+        "Id": "4b6d5163e51c4a88a39ec0dc000d9623",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1782,7 +1782,7 @@
       {
         "ShowGeometry": true,
         "Name": "Code Block",
-        "Id": "9e15030bb3b74fd78955d5142ebdca7a",
+        "Id": "c1783cef14824125baabb42a64706c38",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1792,7 +1792,7 @@
       {
         "ShowGeometry": true,
         "Name": "Layer.ByGeometry",
-        "Id": "90de155255f4466caa17816be24e1b23",
+        "Id": "41bfba055f1045b6bd1a6b4da801882c",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1802,7 +1802,7 @@
       {
         "ShowGeometry": true,
         "Name": "Code Block",
-        "Id": "4d680b79e5884e099d9af91fe0b45387",
+        "Id": "cda1510f5d74404f8af69d8b66ce49d3",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1812,7 +1812,7 @@
       {
         "ShowGeometry": true,
         "Name": "Layer.ByGeometry",
-        "Id": "7325fec4d1f04dfab7267434ae539576",
+        "Id": "3421af95bf004e80b30a3e6c15faf392",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1822,7 +1822,7 @@
       {
         "ShowGeometry": true,
         "Name": "Code Block",
-        "Id": "13eef1e3a54d4c9ca1fc8565a5d20cb7",
+        "Id": "e7ac4a4992fc423ca3d274c325ebfed4",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1832,7 +1832,7 @@
       {
         "ShowGeometry": true,
         "Name": "Layer.ByGeometry",
-        "Id": "079d3ed80a6c4d64b0eb5a486958ee30",
+        "Id": "b7be325cc88141c0af0ad7dbfcc5b019",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1842,7 +1842,7 @@
       {
         "ShowGeometry": true,
         "Name": "Code Block",
-        "Id": "0ed7ceaf303d408e8f0be4e054e631bf",
+        "Id": "d4640dabf8834bfcb7a80c20c3983da3",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1852,7 +1852,7 @@
       {
         "ShowGeometry": true,
         "Name": "List Create",
-        "Id": "215a6d49938941a785d63ad9be421c3f",
+        "Id": "bd0e2f85ad5b450f8b110b960b7f5438",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1862,7 +1862,7 @@
       {
         "ShowGeometry": true,
         "Name": "Drawing.ByLayers",
-        "Id": "97b97069cf6547cb90324685ce6550a6",
+        "Id": "e8838a4bb2a34408aedb15f0aad403d7",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1872,7 +1872,7 @@
       {
         "ShowGeometry": true,
         "Name": "Drawing.Optimize",
-        "Id": "a265b91556c541a6bf1d5060ba9d2a66",
+        "Id": "eb929d3fb1b649a6a66faf7fa531abbf",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1882,7 +1882,7 @@
       {
         "ShowGeometry": true,
         "Name": "SVG file path",
-        "Id": "0d85fa04e3fe451fbce979954048fb70",
+        "Id": "22a4218807cf4b0fb87d01872a3249a1",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1892,7 +1892,7 @@
       {
         "ShowGeometry": true,
         "Name": "Drawing.ExportSvg",
-        "Id": "3c506ed6d66b40b3a431efe50cd162d7",
+        "Id": "9497e45aeee34701aa78bcd247722d87",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1902,7 +1902,7 @@
       {
         "ShowGeometry": true,
         "Name": "Drawing.Statistics",
-        "Id": "4a2e967ecd1249a6954572c41de1ca2c",
+        "Id": "9783c7e987d94975b59af38464995c42",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1912,7 +1912,7 @@
       {
         "ShowGeometry": true,
         "Name": "Watch",
-        "Id": "25b7f292bc5345f2a3a5740decc030b2",
+        "Id": "e9ba44b3622044f2a44376dc0ab0a6a6",
         "IsSetAsInput": false,
         "IsSetAsOutput": false,
         "Excluded": false,
@@ -1922,19 +1922,19 @@
     ],
     "Annotations": [
       {
-        "Id": "964d48bd1d5f41ea9c2dcc62658aa759",
+        "Id": "f20d90c71674410581e044b49c62cf28",
         "Title": "1. Numeral from Dynamo curves",
         "DescriptionText": "",
         "IsExpanded": true,
         "WidthAdjustment": 0.0,
         "HeightAdjustment": 0.0,
         "Nodes": [
-          "cc322c9f835b48a5a18cc665e29020d8",
-          "db719b8a11e743769207c7d16168505b",
-          "526938029f964c55b0325c3ae3b617b6",
-          "8e23ea8ce60a4980b4ba7c3acbf77928",
-          "e0963d605b0f40ccbb8e6885c1bc69cc",
-          "11d8c4ba91074632bd1a4721bd2c2647"
+          "116d29ce0d5a44228d5ceaff0b6246c7",
+          "5eb3e2b745ea4d6fa10571ad3d8a9355",
+          "e3fcf69a146d46d7a1f6b0aabd985c69",
+          "55a37ff34df049fdb5b449fd3fb36cfc",
+          "bbe9239efa5041e3b0333c640714473b",
+          "2f5a854811d644c595771f2d5802c501"
         ],
         "HasNestedGroups": false,
         "Left": -920.0,
@@ -1949,20 +1949,20 @@
         "Background": "#FFC1D676"
       },
       {
-        "Id": "374ab4bda15f4e0c9fc7d1470c0245bc",
+        "Id": "2464b0a76ef1474c9918da04e5e211d1",
         "Title": "2. Halo rings, clipped to the page",
         "DescriptionText": "",
         "IsExpanded": true,
         "WidthAdjustment": 0.0,
         "HeightAdjustment": 0.0,
         "Nodes": [
-          "3a4c32ddf0b847e5b899c5135c5daa6f",
-          "54efc5141f0e4ee9828b25d60df7834f",
-          "920a4c4f37964c058f377b80acce5d84",
-          "ceb46c87cb0c43f18542d8f3d355accd",
-          "170c581c94b043e7a64d477e353ee0ae",
-          "b0e73513a7574311bc7f3f1e80d16776",
-          "ca6d395f28534fc292b8c782854321b1"
+          "4ffb055eff764da0b0014ae6fa0e93fa",
+          "e4d48eb86ffd4dff8bbd57a8005743a5",
+          "1e0d991cfa96425981ddef119164e76a",
+          "25b09227760c4e8284868171f476ffbe",
+          "442db600829a4ab4894921a955eaef4d",
+          "c1f22351ea51451f8982171b24eb13b6",
+          "ee39a6f52c544a41ad7130cd63ed0877"
         ],
         "HasNestedGroups": false,
         "Left": 480.0,
@@ -1977,29 +1977,29 @@
         "Background": "#FFC1D676"
       },
       {
-        "Id": "03e0b46b936843fb89c4fe961f3bb168",
+        "Id": "983384ae078e49ceb8c9dd8cf857dc41",
         "Title": "3. Outline, fill, pens and AxiDraw SVG export",
         "DescriptionText": "",
         "IsExpanded": true,
         "WidthAdjustment": 0.0,
         "HeightAdjustment": 0.0,
         "Nodes": [
-          "77b9345c6999496bbf397939191af6bc",
-          "583f4e8992e54ded87fbadf1b8074a5e",
-          "9e15030bb3b74fd78955d5142ebdca7a",
-          "90de155255f4466caa17816be24e1b23",
-          "4d680b79e5884e099d9af91fe0b45387",
-          "7325fec4d1f04dfab7267434ae539576",
-          "13eef1e3a54d4c9ca1fc8565a5d20cb7",
-          "079d3ed80a6c4d64b0eb5a486958ee30",
-          "0ed7ceaf303d408e8f0be4e054e631bf",
-          "215a6d49938941a785d63ad9be421c3f",
-          "97b97069cf6547cb90324685ce6550a6",
-          "a265b91556c541a6bf1d5060ba9d2a66",
-          "0d85fa04e3fe451fbce979954048fb70",
-          "3c506ed6d66b40b3a431efe50cd162d7",
-          "4a2e967ecd1249a6954572c41de1ca2c",
-          "25b7f292bc5345f2a3a5740decc030b2"
+          "8b61059ec69241bd857ddac3b7245869",
+          "4b6d5163e51c4a88a39ec0dc000d9623",
+          "c1783cef14824125baabb42a64706c38",
+          "41bfba055f1045b6bd1a6b4da801882c",
+          "cda1510f5d74404f8af69d8b66ce49d3",
+          "3421af95bf004e80b30a3e6c15faf392",
+          "e7ac4a4992fc423ca3d274c325ebfed4",
+          "b7be325cc88141c0af0ad7dbfcc5b019",
+          "d4640dabf8834bfcb7a80c20c3983da3",
+          "bd0e2f85ad5b450f8b110b960b7f5438",
+          "e8838a4bb2a34408aedb15f0aad403d7",
+          "eb929d3fb1b649a6a66faf7fa531abbf",
+          "22a4218807cf4b0fb87d01872a3249a1",
+          "9497e45aeee34701aa78bcd247722d87",
+          "9783c7e987d94975b59af38464995c42",
+          "e9ba44b3622044f2a44376dc0ab0a6a6"
         ],
         "HasNestedGroups": false,
         "Left": 480.0,
